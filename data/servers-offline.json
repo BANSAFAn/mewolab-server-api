@@ -1,0 +1,1920 @@
+{
+  "schemaVersion": 2,
+  "source": "MeowLab",
+  "repo": "https://github.com/BANSAFAn/mewolab-server-api",
+  "docs": "https://meowlab.fun/api/",
+  "updatedAt": "2026-12-20T10:44:28.739Z",
+  "total": 52,
+  "counts": {
+    "all": 1235,
+    "license": 1183,
+    "offline": 52,
+    "featured": 128
+  },
+  "servers": [
+    {
+      "slug": "6b6t",
+      "name": "6b6t",
+      "shortName": "6b6t",
+      "ip": "6b6t.org",
+      "host": "6b6t.org",
+      "port": 25565,
+      "accessMode": "offline",
+      "verified": false,
+      "featured": true,
+      "country": "GLOBAL",
+      "platforms": [
+        "Java Edition 1.8–1.21+",
+        "Bedrock Crossplay"
+      ],
+      "tags": [
+        "Anarchy",
+        "Crossplay",
+        "No Rules",
+        "Без ліцензії"
+      ],
+      "icon": "https://meowlab.fun/projects/6b6t/icon.webp",
+      "website": "https://www.6b6t.org",
+      "url": "https://meowlab.fun/project/6b6t/",
+      "onlineHint": 0,
+      "tagline": "Large no-rules anarchy server supporting both non-licensed players and crossplay.",
+      "description": "Large no-rules anarchy server supporting both non-licensed players and crossplay. Connect at 6b6t.org (Java Edition 1.8–1.21+). Supports non-licensed / offline-mode Minecraft accounts.",
+      "locales": {
+        "uk": {
+          "tagline": "Великий анархічний сервер без правил із підтримкою піратки та кросплею.",
+          "description": "Великий анархічний сервер без правил із підтримкою піратки та кросплею. Підключення доступне за адресою 6b6t.org (Java Edition 1.8–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти)."
+        },
+        "en": {
+          "tagline": "Large no-rules anarchy server supporting both non-licensed players and crossplay.",
+          "description": "Large no-rules anarchy server supporting both non-licensed players and crossplay. Connect at 6b6t.org (Java Edition 1.8–1.21+). Supports non-licensed / offline-mode Minecraft accounts."
+        }
+      }
+    },
+    {
+      "slug": "anarchia-gg",
+      "name": "Anarchia.gg",
+      "shortName": "Anarchia.gg",
+      "ip": "anarchia.gg",
+      "host": "anarchia.gg",
+      "port": 25565,
+      "accessMode": "offline",
+      "verified": false,
+      "featured": true,
+      "country": "PL",
+      "platforms": [
+        "Java Edition 1.8–1.21+"
+      ],
+      "tags": [
+        "Anarchy",
+        "BoxPvP",
+        "Survival",
+        "Polish",
+        "Без ліцензії"
+      ],
+      "icon": "https://meowlab.fun/projects/anarchia-gg/icon.webp",
+      "website": "https://anarchia.gg",
+      "url": "https://meowlab.fun/project/anarchia-gg/",
+      "onlineHint": 0,
+      "tagline": "One of Poland’s largest non-licensed servers featuring Anarchy, BoxPvP, and SMP.",
+      "description": "One of Poland’s largest non-licensed servers featuring Anarchy, BoxPvP, and SMP. Connect at anarchia.gg (Java Edition 1.8–1.21+). Supports non-licensed / offline-mode Minecraft accounts.",
+      "locales": {
+        "uk": {
+          "tagline": "Один із найбільших польських серверів без ліцензії: Анархія, BoxPvP, SMP.",
+          "description": "Один із найбільших польських серверів без ліцензії: Анархія, BoxPvP, SMP. Підключення доступне за адресою anarchia.gg (Java Edition 1.8–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти)."
+        },
+        "en": {
+          "tagline": "One of Poland’s largest non-licensed servers featuring Anarchy, BoxPvP, and SMP.",
+          "description": "One of Poland’s largest non-licensed servers featuring Anarchy, BoxPvP, and SMP. Connect at anarchia.gg (Java Edition 1.8–1.21+). Supports non-licensed / offline-mode Minecraft accounts."
+        }
+      }
+    },
+    {
+      "slug": "basicland-cz",
+      "name": "BasicLand.cz",
+      "shortName": "BasicLand.cz",
+      "ip": "play.basicland.cz",
+      "host": "play.basicland.cz",
+      "port": 25565,
+      "accessMode": "offline",
+      "verified": false,
+      "featured": true,
+      "country": "CZ",
+      "platforms": [
+        "Java Edition 1.7.2–1.21+"
+      ],
+      "tags": [
+        "Survival",
+        "Skyblock",
+        "OneBlock",
+        "Czech",
+        "Без ліцензії"
+      ],
+      "icon": "https://meowlab.fun/projects/basicland-cz/icon.webp",
+      "website": "https://basicland.cz",
+      "url": "https://meowlab.fun/project/basicland-cz/",
+      "onlineHint": 0,
+      "tagline": "Czech non-licensed server with Survival, OneBlock, Skyblock, and economy.",
+      "description": "Czech non-licensed server with Survival, OneBlock, Skyblock, and economy. Connect at play.basicland.cz (Java Edition 1.7.2–1.21+). Supports non-licensed / offline-mode Minecraft accounts.",
+      "locales": {
+        "uk": {
+          "tagline": "Чеський сервер без ліцензії з Survival, OneBlock, Skyblock та економікою.",
+          "description": "Чеський сервер без ліцензії з Survival, OneBlock, Skyblock та економікою. Підключення доступне за адресою play.basicland.cz (Java Edition 1.7.2–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти)."
+        },
+        "en": {
+          "tagline": "Czech non-licensed server with Survival, OneBlock, Skyblock, and economy.",
+          "description": "Czech non-licensed server with Survival, OneBlock, Skyblock, and economy. Connect at play.basicland.cz (Java Edition 1.7.2–1.21+). Supports non-licensed / offline-mode Minecraft accounts."
+        }
+      }
+    },
+    {
+      "slug": "blocksmc",
+      "name": "BlocksMC",
+      "shortName": "BlocksMC",
+      "ip": "blocksmc.com",
+      "host": "blocksmc.com",
+      "port": 25565,
+      "accessMode": "offline",
+      "verified": false,
+      "featured": true,
+      "country": "DE",
+      "platforms": [
+        "Java Edition 1.8 - 1.21+"
+      ],
+      "tags": [
+        "server",
+        "Minecraft Server",
+        "BedWars",
+        "SkyWars",
+        "PvP",
+        "Minigames",
+        "Без ліцензії"
+      ],
+      "icon": "https://meowlab.fun/projects/blocksmc/icon.webp",
+      "website": "https://blocksmc.com",
+      "url": "https://meowlab.fun/project/blocksmc/",
+      "onlineHint": 0,
+      "tagline": "Popular non-licensed PvP minigame network with BedWars, SkyWars, and Duels",
+      "description": "BlocksMC focuses on fast-paced PvP minigames including BedWars, SkyWars, EggWars, Gravity, and Duels with low European ping and no license requirement.",
+      "locales": {
+        "uk": {
+          "tagline": "Популярна піратська PvP-мережа з BedWars, SkyWars, Duels та класичними мінііграми",
+          "description": "BlocksMC спеціалізується на швидких динамічних мінііграх (BedWars, SkyWars, EggWars, Gravity, Build Battle) з низьким пінгом у Європі та підтримкою гри без ліцензії."
+        },
+        "en": {
+          "tagline": "Popular non-licensed PvP minigame network with BedWars, SkyWars, and Duels",
+          "description": "BlocksMC focuses on fast-paced PvP minigames including BedWars, SkyWars, EggWars, Gravity, and Duels with low European ping and no license requirement."
+        }
+      }
+    },
+    {
+      "slug": "coralmc",
+      "name": "CoralMC",
+      "shortName": "CoralMC",
+      "ip": "play.coralmc.it",
+      "host": "play.coralmc.it",
+      "port": 25565,
+      "accessMode": "offline",
+      "verified": false,
+      "featured": true,
+      "country": "IT",
+      "platforms": [
+        "Java Edition 1.7–1.21+"
+      ],
+      "tags": [
+        "BedWars",
+        "Practice",
+        "Survival",
+        "Italian",
+        "Без ліцензії"
+      ],
+      "icon": "https://meowlab.fun/projects/coralmc/icon.webp",
+      "website": "https://coralmc.it",
+      "url": "https://meowlab.fun/project/coralmc/",
+      "onlineHint": 0,
+      "tagline": "Italy’s largest non-licensed server featuring BedWars, Practice, and Survival.",
+      "description": "Italy’s largest non-licensed server featuring BedWars, Practice, and Survival. Connect at play.coralmc.it (Java Edition 1.7–1.21+). Supports non-licensed / offline-mode Minecraft accounts.",
+      "locales": {
+        "uk": {
+          "tagline": "Найбільший італійський сервер без ліцензії: BedWars, Practice, KitPvP, Survival.",
+          "description": "Найбільший італійський сервер без ліцензії: BedWars, Practice, KitPvP, Survival. Підключення доступне за адресою play.coralmc.it (Java Edition 1.7–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти)."
+        },
+        "en": {
+          "tagline": "Italy’s largest non-licensed server featuring BedWars, Practice, and Survival.",
+          "description": "Italy’s largest non-licensed server featuring BedWars, Practice, and Survival. Connect at play.coralmc.it (Java Edition 1.7–1.21+). Supports non-licensed / offline-mode Minecraft accounts."
+        }
+      }
+    },
+    {
+      "slug": "crafted-pl",
+      "name": "Crafted.pl",
+      "shortName": "Crafted.pl",
+      "ip": "crafted.pl",
+      "host": "crafted.pl",
+      "port": 25565,
+      "accessMode": "offline",
+      "verified": false,
+      "featured": true,
+      "country": "PL",
+      "platforms": [
+        "Java Edition 1.8–1.21+"
+      ],
+      "tags": [
+        "Survival",
+        "Skyblock",
+        "FreeBuild",
+        "Polish",
+        "Без ліцензії"
+      ],
+      "icon": "https://meowlab.fun/projects/crafted-pl/icon.webp",
+      "website": "https://crafted.pl",
+      "url": "https://meowlab.fun/project/crafted-pl/",
+      "onlineHint": 0,
+      "tagline": "Well-known Polish non-licensed network: FreeBuild, Skyblock, Survival Extreme.",
+      "description": "Well-known Polish non-licensed network: FreeBuild, Skyblock, Survival Extreme. Connect at crafted.pl (Java Edition 1.8–1.21+). Supports non-licensed / offline-mode Minecraft accounts.",
+      "locales": {
+        "uk": {
+          "tagline": "Відомий польський сервер без ліцензії: FreeBuild, Skyblock, Survival Extreme.",
+          "description": "Відомий польський сервер без ліцензії: FreeBuild, Skyblock, Survival Extreme. Підключення доступне за адресою crafted.pl (Java Edition 1.8–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти)."
+        },
+        "en": {
+          "tagline": "Well-known Polish non-licensed network: FreeBuild, Skyblock, Survival Extreme.",
+          "description": "Well-known Polish non-licensed network: FreeBuild, Skyblock, Survival Extreme. Connect at crafted.pl (Java Edition 1.8–1.21+). Supports non-licensed / offline-mode Minecraft accounts."
+        }
+      }
+    },
+    {
+      "slug": "craftmc-pl",
+      "name": "CraftMC.pl",
+      "shortName": "CraftMC.pl",
+      "ip": "craftmc.pl",
+      "host": "craftmc.pl",
+      "port": 25565,
+      "accessMode": "offline",
+      "verified": false,
+      "featured": true,
+      "country": "PL",
+      "platforms": [
+        "Java Edition 1.8–1.21+"
+      ],
+      "tags": [
+        "Survival",
+        "Skyblock",
+        "BedWars",
+        "Polish",
+        "Без ліцензії"
+      ],
+      "icon": "https://meowlab.fun/projects/craftmc-pl/icon.webp",
+      "website": "https://craftmc.pl",
+      "url": "https://meowlab.fun/project/craftmc-pl/",
+      "onlineHint": 0,
+      "tagline": "One of the largest Polish non-licensed servers with Survival, BedWars, and Skyblock.",
+      "description": "One of the largest Polish non-licensed servers with Survival, BedWars, and Skyblock. Connect at craftmc.pl (Java Edition 1.8–1.21+). Supports non-licensed / offline-mode Minecraft accounts.",
+      "locales": {
+        "uk": {
+          "tagline": "Один із найбільших польських серверів без ліцензії: Survival, BedWars, Skyblock.",
+          "description": "Один із найбільших польських серверів без ліцензії: Survival, BedWars, Skyblock. Підключення доступне за адресою craftmc.pl (Java Edition 1.8–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти)."
+        },
+        "en": {
+          "tagline": "One of the largest Polish non-licensed servers with Survival, BedWars, and Skyblock.",
+          "description": "One of the largest Polish non-licensed servers with Survival, BedWars, and Skyblock. Connect at craftmc.pl (Java Edition 1.8–1.21+). Supports non-licensed / offline-mode Minecraft accounts."
+        }
+      }
+    },
+    {
+      "slug": "craftplay",
+      "name": "CraftPlay.pl",
+      "shortName": "CraftPlay.pl",
+      "ip": "craftplay.pl",
+      "host": "craftplay.pl",
+      "port": 25565,
+      "accessMode": "offline",
+      "verified": false,
+      "featured": true,
+      "country": "PL",
+      "platforms": [
+        "Java Edition 1.7.2–1.21+"
+      ],
+      "tags": [
+        "BedWars",
+        "Survival",
+        "Skyblock",
+        "Polish",
+        "Без ліцензії"
+      ],
+      "icon": "https://meowlab.fun/projects/craftplay/icon.webp",
+      "website": "https://craftplay.pl",
+      "url": "https://meowlab.fun/project/craftplay/",
+      "onlineHint": 0,
+      "tagline": "Polish non-licensed network with BedWars, Survival, Skyblock, and minigames.",
+      "description": "Polish non-licensed network with BedWars, Survival, Skyblock, and minigames. Connect at craftplay.pl (Java Edition 1.7.2–1.21+). Supports non-licensed / offline-mode Minecraft accounts.",
+      "locales": {
+        "uk": {
+          "tagline": "Польський сервер без ліцензії з BedWars, Survival, Skyblock та мінііграми.",
+          "description": "Польський сервер без ліцензії з BedWars, Survival, Skyblock та мінііграми. Підключення доступне за адресою craftplay.pl (Java Edition 1.7.2–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти)."
+        },
+        "en": {
+          "tagline": "Polish non-licensed network with BedWars, Survival, Skyblock, and minigames.",
+          "description": "Polish non-licensed network with BedWars, Survival, Skyblock, and minigames. Connect at craftplay.pl (Java Edition 1.7.2–1.21+). Supports non-licensed / offline-mode Minecraft accounts."
+        }
+      }
+    },
+    {
+      "slug": "craftyourtown",
+      "name": "CraftYourTown",
+      "shortName": "CraftYourTown",
+      "ip": "play.craftyourtown.com",
+      "host": "play.craftyourtown.com",
+      "port": 25565,
+      "accessMode": "offline",
+      "verified": false,
+      "featured": true,
+      "country": "ES",
+      "platforms": [
+        "Java Edition 1.7.2–1.21+"
+      ],
+      "tags": [
+        "Survival",
+        "Towny",
+        "Skyblock",
+        "Без ліцензії"
+      ],
+      "icon": "https://meowlab.fun/projects/craftyourtown/icon.webp",
+      "website": "https://craftyourtown.com",
+      "url": "https://meowlab.fun/project/craftyourtown/",
+      "onlineHint": 0,
+      "tagline": "Non-licensed server focused on Towny, Survival, and Skyblock.",
+      "description": "Non-licensed server focused on Towny, Survival, and Skyblock. Connect at play.craftyourtown.com (Java Edition 1.7.2–1.21+). Supports non-licensed / offline-mode Minecraft accounts.",
+      "locales": {
+        "uk": {
+          "tagline": "Сервер без ліцензії з режимами Towny, Survival та Skyblock.",
+          "description": "Сервер без ліцензії з режимами Towny, Survival та Skyblock. Підключення доступне за адресою play.craftyourtown.com (Java Edition 1.7.2–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти)."
+        },
+        "en": {
+          "tagline": "Non-licensed server focused on Towny, Survival, and Skyblock.",
+          "description": "Non-licensed server focused on Towny, Survival, and Skyblock. Connect at play.craftyourtown.com (Java Edition 1.7.2–1.21+). Supports non-licensed / offline-mode Minecraft accounts."
+        }
+      }
+    },
+    {
+      "slug": "extremecraft",
+      "name": "ExtremeCraft",
+      "shortName": "ExtremeCraft",
+      "ip": "play.extremecraft.net",
+      "host": "play.extremecraft.net",
+      "port": 25565,
+      "accessMode": "offline",
+      "verified": false,
+      "featured": true,
+      "country": "GLOBAL",
+      "platforms": [
+        "Java Edition 1.7.2–1.21+"
+      ],
+      "tags": [
+        "Skyblock",
+        "Survival",
+        "Prison",
+        "BedWars",
+        "Без ліцензії"
+      ],
+      "icon": "https://meowlab.fun/projects/extremecraft/icon.webp",
+      "website": "https://extremecraft.net",
+      "url": "https://meowlab.fun/project/extremecraft/",
+      "onlineHint": 0,
+      "tagline": "Multi-mode non-licensed network with Skyblock, BedWars, Prison, and Survival.",
+      "description": "Multi-mode non-licensed network with Skyblock, BedWars, Prison, and Survival. Connect at play.extremecraft.net (Java Edition 1.7.2–1.21+). Supports non-licensed / offline-mode Minecraft accounts.",
+      "locales": {
+        "uk": {
+          "tagline": "Багаторежимний сервер без ліцензії: Skyblock, BedWars, Prison, Factions та Survival.",
+          "description": "Багаторежимний сервер без ліцензії: Skyblock, BedWars, Prison, Factions та Survival. Підключення доступне за адресою play.extremecraft.net (Java Edition 1.7.2–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти)."
+        },
+        "en": {
+          "tagline": "Multi-mode non-licensed network with Skyblock, BedWars, Prison, and Survival.",
+          "description": "Multi-mode non-licensed network with Skyblock, BedWars, Prison, and Survival. Connect at play.extremecraft.net (Java Edition 1.7.2–1.21+). Supports non-licensed / offline-mode Minecraft accounts."
+        }
+      }
+    },
+    {
+      "slug": "fakepixel",
+      "name": "Fakepixel",
+      "shortName": "Fakepixel",
+      "ip": "mc.fakepixel.fun",
+      "host": "mc.fakepixel.fun",
+      "port": 25565,
+      "accessMode": "offline",
+      "verified": false,
+      "featured": true,
+      "country": "GLOBAL",
+      "platforms": [
+        "Java Edition 1.8–1.21+"
+      ],
+      "tags": [
+        "Skyblock",
+        "BedWars",
+        "Minigames",
+        "Без ліцензії"
+      ],
+      "icon": "https://meowlab.fun/projects/fakepixel/icon.webp",
+      "website": "https://fakepixel.fun",
+      "url": "https://meowlab.fun/project/fakepixel/",
+      "onlineHint": 0,
+      "tagline": "Popular non-licensed server featuring Skyblock, BedWars, SkyWars, and Duels.",
+      "description": "Popular non-licensed server featuring Skyblock, BedWars, SkyWars, and Duels. Connect at mc.fakepixel.fun (Java Edition 1.8–1.21+). Supports non-licensed / offline-mode Minecraft accounts.",
+      "locales": {
+        "uk": {
+          "tagline": "Популярний сервер без ліцензії з Skyblock, BedWars, SkyWars та Duels.",
+          "description": "Популярний сервер без ліцензії з Skyblock, BedWars, SkyWars та Duels. Підключення доступне за адресою mc.fakepixel.fun (Java Edition 1.8–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти)."
+        },
+        "en": {
+          "tagline": "Popular non-licensed server featuring Skyblock, BedWars, SkyWars, and Duels.",
+          "description": "Popular non-licensed server featuring Skyblock, BedWars, SkyWars, and Duels. Connect at mc.fakepixel.fun (Java Edition 1.8–1.21+). Supports non-licensed / offline-mode Minecraft accounts."
+        }
+      }
+    },
+    {
+      "slug": "feargames",
+      "name": "FearGames",
+      "shortName": "FearGames",
+      "ip": "mc.feargames.it",
+      "host": "mc.feargames.it",
+      "port": 25565,
+      "accessMode": "offline",
+      "verified": false,
+      "featured": true,
+      "country": "IT",
+      "platforms": [
+        "Java Edition 1.8–1.21+"
+      ],
+      "tags": [
+        "Minigames",
+        "BedWars",
+        "SkyWars",
+        "Italian",
+        "Без ліцензії"
+      ],
+      "icon": "https://meowlab.fun/projects/feargames/icon.webp",
+      "website": "https://feargames.it",
+      "url": "https://meowlab.fun/project/feargames/",
+      "onlineHint": 0,
+      "tagline": "Italian non-licensed minigames network with BedWars, SkyWars, and Survival.",
+      "description": "Italian non-licensed minigames network with BedWars, SkyWars, and Survival. Connect at mc.feargames.it (Java Edition 1.8–1.21+). Supports non-licensed / offline-mode Minecraft accounts.",
+      "locales": {
+        "uk": {
+          "tagline": "Італійська мережа мініігор, BedWars, SkyWars та Survival без ліцензії.",
+          "description": "Італійська мережа мініігор, BedWars, SkyWars та Survival без ліцензії. Підключення доступне за адресою mc.feargames.it (Java Edition 1.8–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти)."
+        },
+        "en": {
+          "tagline": "Italian non-licensed minigames network with BedWars, SkyWars, and Survival.",
+          "description": "Italian non-licensed minigames network with BedWars, SkyWars, and Survival. Connect at mc.feargames.it (Java Edition 1.8–1.21+). Supports non-licensed / offline-mode Minecraft accounts."
+        }
+      }
+    },
+    {
+      "slug": "flamemc",
+      "name": "FlameMC",
+      "shortName": "FlameMC",
+      "ip": "flamemc.com.br",
+      "host": "flamemc.com.br",
+      "port": 25565,
+      "accessMode": "offline",
+      "verified": false,
+      "featured": true,
+      "country": "BR",
+      "platforms": [
+        "Java Edition 1.7+"
+      ],
+      "tags": [
+        "BedWars",
+        "PvP",
+        "SkyWars",
+        "Без ліцензії"
+      ],
+      "icon": "https://meowlab.fun/projects/flamemc/icon.webp",
+      "website": "https://flamemc.com.br",
+      "url": "https://meowlab.fun/project/flamemc/",
+      "onlineHint": 0,
+      "tagline": "Brazilian non-licensed server for BedWars, SkyWars, and PvP.",
+      "description": "Brazilian non-licensed server for BedWars, SkyWars, and PvP. Connect at flamemc.com.br (Java Edition 1.7+). Supports non-licensed / offline-mode Minecraft accounts.",
+      "locales": {
+        "uk": {
+          "tagline": "Бразильський сервер без ліцензії для BedWars, SkyWars та PvP.",
+          "description": "Бразильський сервер без ліцензії для BedWars, SkyWars та PvP. Підключення доступне за адресою flamemc.com.br (Java Edition 1.7+). Сервер підтримує вхід без ліцензії (офлайн-акаунти)."
+        },
+        "en": {
+          "tagline": "Brazilian non-licensed server for BedWars, SkyWars, and PvP.",
+          "description": "Brazilian non-licensed server for BedWars, SkyWars, and PvP. Connect at flamemc.com.br (Java Edition 1.7+). Supports non-licensed / offline-mode Minecraft accounts."
+        }
+      }
+    },
+    {
+      "slug": "gamster",
+      "name": "Gamster",
+      "shortName": "Gamster",
+      "ip": "mc.gamster.org",
+      "host": "mc.gamster.org",
+      "port": 25565,
+      "accessMode": "offline",
+      "verified": false,
+      "featured": true,
+      "country": "RO",
+      "platforms": [
+        "Java Edition 1.8 - 1.21+"
+      ],
+      "tags": [
+        "server",
+        "Minecraft Server",
+        "BedWars",
+        "SkyPvP",
+        "Survival",
+        "Minigames",
+        "Без ліцензії"
+      ],
+      "icon": "https://meowlab.fun/projects/gamster/icon.webp",
+      "website": "https://gamster.org",
+      "url": "https://meowlab.fun/project/gamster/",
+      "onlineHint": 0,
+      "tagline": "European non-licensed network offering BedWars, SkyPvP, Survival, and SkyBlock",
+      "description": "Gamster is a long-running European Minecraft network supporting offline accounts with BedWars, SkyPvP, Survival, and SkyBlock.",
+      "locales": {
+        "uk": {
+          "tagline": "Європейський сервер без ліцензії з BedWars, SkyPvP, Survival і креативними режимами",
+          "description": "Gamster — перевірена часом європейська мережа Minecraft із підтримкою гри без ліцензії, де доступні BedWars, SkyPvP, Survival, SkyBlock і сезонні івенти."
+        },
+        "en": {
+          "tagline": "European non-licensed network offering BedWars, SkyPvP, Survival, and SkyBlock",
+          "description": "Gamster is a long-running European Minecraft network supporting offline accounts with BedWars, SkyPvP, Survival, and SkyBlock."
+        }
+      }
+    },
+    {
+      "slug": "gladmc",
+      "name": "GladMC",
+      "shortName": "GladMC",
+      "ip": "jogar.gladmc.com",
+      "host": "jogar.gladmc.com",
+      "port": 25565,
+      "accessMode": "offline",
+      "verified": false,
+      "featured": true,
+      "country": "BR",
+      "platforms": [
+        "Java Edition 1.8+"
+      ],
+      "tags": [
+        "Factions",
+        "RankUP",
+        "Survival",
+        "Без ліцензії"
+      ],
+      "icon": "https://meowlab.fun/projects/gladmc/icon.webp",
+      "website": "https://gladmc.com",
+      "url": "https://meowlab.fun/project/gladmc/",
+      "onlineHint": 0,
+      "tagline": "Popular Brazilian non-licensed server featuring Factions, RankUP, and Survival.",
+      "description": "Popular Brazilian non-licensed server featuring Factions, RankUP, and Survival. Connect at jogar.gladmc.com (Java Edition 1.8+). Supports non-licensed / offline-mode Minecraft accounts.",
+      "locales": {
+        "uk": {
+          "tagline": "Популярний бразильський сервер без ліцензії з Factions, RankUP та Survival.",
+          "description": "Популярний бразильський сервер без ліцензії з Factions, RankUP та Survival. Підключення доступне за адресою jogar.gladmc.com (Java Edition 1.8+). Сервер підтримує вхід без ліцензії (офлайн-акаунти)."
+        },
+        "en": {
+          "tagline": "Popular Brazilian non-licensed server featuring Factions, RankUP, and Survival.",
+          "description": "Popular Brazilian non-licensed server featuring Factions, RankUP, and Survival. Connect at jogar.gladmc.com (Java Edition 1.8+). Supports non-licensed / offline-mode Minecraft accounts."
+        }
+      }
+    },
+    {
+      "slug": "heromc",
+      "name": "HeroMC",
+      "shortName": "HeroMC",
+      "ip": "heromc.net",
+      "host": "heromc.net",
+      "port": 25565,
+      "accessMode": "offline",
+      "verified": false,
+      "featured": true,
+      "country": "VN",
+      "platforms": [
+        "Java Edition 1.8+"
+      ],
+      "tags": [
+        "BedWars",
+        "Skyblock",
+        "Survival",
+        "Asia",
+        "Без ліцензії"
+      ],
+      "icon": "https://meowlab.fun/projects/heromc/icon.webp",
+      "website": "https://heromc.net",
+      "url": "https://meowlab.fun/project/heromc/",
+      "onlineHint": 0,
+      "tagline": "Popular Asian non-licensed network with BedWars, Skyblock, and Survival.",
+      "description": "Popular Asian non-licensed network with BedWars, Skyblock, and Survival. Connect at heromc.net (Java Edition 1.8+). Supports non-licensed / offline-mode Minecraft accounts.",
+      "locales": {
+        "uk": {
+          "tagline": "Популярний азійський сервер без ліцензії з BedWars, Skyblock та Survival.",
+          "description": "Популярний азійський сервер без ліцензії з BedWars, Skyblock та Survival. Підключення доступне за адресою heromc.net (Java Edition 1.8+). Сервер підтримує вхід без ліцензії (офлайн-акаунти)."
+        },
+        "en": {
+          "tagline": "Popular Asian non-licensed network with BedWars, Skyblock, and Survival.",
+          "description": "Popular Asian non-licensed network with BedWars, Skyblock, and Survival. Connect at heromc.net (Java Edition 1.8+). Supports non-licensed / offline-mode Minecraft accounts."
+        }
+      }
+    },
+    {
+      "slug": "hycraft",
+      "name": "HyCraft",
+      "shortName": "HyCraft",
+      "ip": "play.hycraft.us",
+      "host": "play.hycraft.us",
+      "port": 25565,
+      "accessMode": "offline",
+      "verified": false,
+      "featured": true,
+      "country": "ES",
+      "platforms": [
+        "Java Edition 1.7.2–1.21+"
+      ],
+      "tags": [
+        "BedWars",
+        "Skyblock",
+        "Survival",
+        "Без ліцензії"
+      ],
+      "icon": "https://meowlab.fun/projects/hycraft/icon.webp",
+      "website": "https://hycraft.us",
+      "url": "https://meowlab.fun/project/hycraft/",
+      "onlineHint": 0,
+      "tagline": "Spanish non-licensed server with BedWars, Skyblock, Practice, and Survival.",
+      "description": "Spanish non-licensed server with BedWars, Skyblock, Practice, and Survival. Connect at play.hycraft.us (Java Edition 1.7.2–1.21+). Supports non-licensed / offline-mode Minecraft accounts.",
+      "locales": {
+        "uk": {
+          "tagline": "Іспаномовний сервер без ліцензії з BedWars, Skyblock, Practice та Survival.",
+          "description": "Іспаномовний сервер без ліцензії з BedWars, Skyblock, Practice та Survival. Підключення доступне за адресою play.hycraft.us (Java Edition 1.7.2–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти)."
+        },
+        "en": {
+          "tagline": "Spanish non-licensed server with BedWars, Skyblock, Practice, and Survival.",
+          "description": "Spanish non-licensed server with BedWars, Skyblock, Practice, and Survival. Connect at play.hycraft.us (Java Edition 1.7.2–1.21+). Supports non-licensed / offline-mode Minecraft accounts."
+        }
+      }
+    },
+    {
+      "slug": "hylex-br",
+      "name": "Hylex",
+      "shortName": "Hylex",
+      "ip": "hylex.net",
+      "host": "hylex.net",
+      "port": 25565,
+      "accessMode": "offline",
+      "verified": false,
+      "featured": true,
+      "country": "BR",
+      "platforms": [
+        "Java Edition 1.8–1.21+"
+      ],
+      "tags": [
+        "BedWars",
+        "SkyWars",
+        "Duels",
+        "Без ліцензії"
+      ],
+      "icon": "https://meowlab.fun/projects/hylex-br/icon.webp",
+      "website": "https://hylex.net",
+      "url": "https://meowlab.fun/project/hylex-br/",
+      "onlineHint": 0,
+      "tagline": "Latin American non-licensed server with BedWars, Duels, and SkyWars.",
+      "description": "Latin American non-licensed server with BedWars, Duels, and SkyWars. Connect at hylex.net (Java Edition 1.8–1.21+). Supports non-licensed / offline-mode Minecraft accounts.",
+      "locales": {
+        "uk": {
+          "tagline": "Латиноамериканський сервер без ліцензії з BedWars, Duels та SkyWars.",
+          "description": "Латиноамериканський сервер без ліцензії з BedWars, Duels та SkyWars. Підключення доступне за адресою hylex.net (Java Edition 1.8–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти)."
+        },
+        "en": {
+          "tagline": "Latin American non-licensed server with BedWars, Duels, and SkyWars.",
+          "description": "Latin American non-licensed server with BedWars, Duels, and SkyWars. Connect at hylex.net (Java Edition 1.8–1.21+). Supports non-licensed / offline-mode Minecraft accounts."
+        }
+      }
+    },
+    {
+      "slug": "hylexmc",
+      "name": "HylexMC",
+      "shortName": "HylexMC",
+      "ip": "play.hylexmc.net",
+      "host": "play.hylexmc.net",
+      "port": 25565,
+      "accessMode": "offline",
+      "verified": false,
+      "featured": true,
+      "country": "GLOBAL",
+      "platforms": [
+        "Java Edition 1.7.2–1.21+"
+      ],
+      "tags": [
+        "BedWars",
+        "Practice",
+        "SkyWars",
+        "Без ліцензії"
+      ],
+      "icon": "https://meowlab.fun/projects/hylexmc/icon.webp",
+      "website": "https://hylexmc.net",
+      "url": "https://meowlab.fun/project/hylexmc/",
+      "onlineHint": 0,
+      "tagline": "International non-licensed network for BedWars, SkyWars, and PvP practice.",
+      "description": "International non-licensed network for BedWars, SkyWars, and PvP practice. Connect at play.hylexmc.net (Java Edition 1.7.2–1.21+). Supports non-licensed / offline-mode Minecraft accounts.",
+      "locales": {
+        "uk": {
+          "tagline": "Міжнародний сервер без ліцензії для BedWars, SkyWars та PvP-практики.",
+          "description": "Міжнародний сервер без ліцензії для BedWars, SkyWars та PvP-практики. Підключення доступне за адресою play.hylexmc.net (Java Edition 1.7.2–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти)."
+        },
+        "en": {
+          "tagline": "International non-licensed network for BedWars, SkyWars, and PvP practice.",
+          "description": "International non-licensed network for BedWars, SkyWars, and PvP practice. Connect at play.hylexmc.net (Java Edition 1.7.2–1.21+). Supports non-licensed / offline-mode Minecraft accounts."
+        }
+      }
+    },
+    {
+      "slug": "jartex-network",
+      "name": "JartexNetwork",
+      "shortName": "JartexNetwork",
+      "ip": "play.jartexnetwork.com",
+      "host": "play.jartexnetwork.com",
+      "port": 25565,
+      "accessMode": "offline",
+      "verified": false,
+      "featured": true,
+      "country": "NL",
+      "platforms": [
+        "Java Edition 1.8 - 1.21+"
+      ],
+      "tags": [
+        "server",
+        "Minecraft Server",
+        "BedWars",
+        "SkyWars",
+        "Prison",
+        "SkyBlock",
+        "Без ліцензії"
+      ],
+      "icon": "https://meowlab.fun/projects/jartex-network/icon.webp",
+      "website": "https://jartexnetwork.com",
+      "url": "https://meowlab.fun/project/jartex-network/",
+      "onlineHint": 0,
+      "tagline": "Major non-licensed European network featuring BedWars, SkyWars, Prison, and SkyBlock",
+      "description": "JartexNetwork is one of the largest cracked-friendly Minecraft networks offering BedWars, SkyWars, Practice PvP, OP Prison, SkyBlock, Survival, and seasonal Factions.",
+      "locales": {
+        "uk": {
+          "tagline": "Велика європейська мережа без ліцензії: BedWars, SkyWars, Prison, SkyBlock та Factions",
+          "description": "JartexNetwork — один із найбільших серверів Minecraft без вимоги ліцензії. Пропонує десятки режимів: BedWars, SkyWars, Practice PvP, OP Prison, SkyBlock, Survival і Factions із регулярними сезонами."
+        },
+        "en": {
+          "tagline": "Major non-licensed European network featuring BedWars, SkyWars, Prison, and SkyBlock",
+          "description": "JartexNetwork is one of the largest cracked-friendly Minecraft networks offering BedWars, SkyWars, Practice PvP, OP Prison, SkyBlock, Survival, and seasonal Factions."
+        }
+      }
+    },
+    {
+      "slug": "kokscraft",
+      "name": "KoksCraft",
+      "shortName": "KoksCraft",
+      "ip": "kokscraft.pl",
+      "host": "kokscraft.pl",
+      "port": 25565,
+      "accessMode": "offline",
+      "verified": false,
+      "featured": true,
+      "country": "PL",
+      "platforms": [
+        "Java Edition 1.7.2–1.21+"
+      ],
+      "tags": [
+        "Survival",
+        "BoxPvP",
+        "Anarchy",
+        "Polish",
+        "Без ліцензії"
+      ],
+      "icon": "https://meowlab.fun/projects/kokscraft/icon.webp",
+      "website": "https://kokscraft.pl",
+      "url": "https://meowlab.fun/project/kokscraft/",
+      "onlineHint": 0,
+      "tagline": "Popular Polish non-licensed server featuring BoxPvP, Survival, and Anarchy.",
+      "description": "Popular Polish non-licensed server featuring BoxPvP, Survival, and Anarchy. Connect at kokscraft.pl (Java Edition 1.7.2–1.21+). Supports non-licensed / offline-mode Minecraft accounts.",
+      "locales": {
+        "uk": {
+          "tagline": "Популярний польський сервер без ліцензії з BoxPvP, Survival та Anarchia.",
+          "description": "Популярний польський сервер без ліцензії з BoxPvP, Survival та Anarchia. Підключення доступне за адресою kokscraft.pl (Java Edition 1.7.2–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти)."
+        },
+        "en": {
+          "tagline": "Popular Polish non-licensed server featuring BoxPvP, Survival, and Anarchy.",
+          "description": "Popular Polish non-licensed server featuring BoxPvP, Survival, and Anarchy. Connect at kokscraft.pl (Java Edition 1.7.2–1.21+). Supports non-licensed / offline-mode Minecraft accounts."
+        }
+      }
+    },
+    {
+      "slug": "librecraft",
+      "name": "LibreCraft",
+      "shortName": "LibreCraft",
+      "ip": "librecraft.com",
+      "host": "librecraft.com",
+      "port": 25565,
+      "accessMode": "offline",
+      "verified": false,
+      "featured": true,
+      "country": "ES",
+      "platforms": [
+        "Java Edition 1.8–1.21+"
+      ],
+      "tags": [
+        "BedWars",
+        "SkyWars",
+        "Survival",
+        "Spanish",
+        "Без ліцензії"
+      ],
+      "icon": "https://meowlab.fun/projects/librecraft/icon.webp",
+      "website": "https://librecraft.com",
+      "url": "https://meowlab.fun/project/librecraft/",
+      "onlineHint": 0,
+      "tagline": "Large Spanish non-licensed network featuring BedWars, SkyWars, and Survival.",
+      "description": "Large Spanish non-licensed network featuring BedWars, SkyWars, and Survival. Connect at librecraft.com (Java Edition 1.8–1.21+). Supports non-licensed / offline-mode Minecraft accounts.",
+      "locales": {
+        "uk": {
+          "tagline": "Великий іспаномовний сервер без ліцензії з BedWars, SkyWars та Survival.",
+          "description": "Великий іспаномовний сервер без ліцензії з BedWars, SkyWars та Survival. Підключення доступне за адресою librecraft.com (Java Edition 1.8–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти)."
+        },
+        "en": {
+          "tagline": "Large Spanish non-licensed network featuring BedWars, SkyWars, and Survival.",
+          "description": "Large Spanish non-licensed network featuring BedWars, SkyWars, and Survival. Connect at librecraft.com (Java Edition 1.8–1.21+). Supports non-licensed / offline-mode Minecraft accounts."
+        }
+      }
+    },
+    {
+      "slug": "luckyvn",
+      "name": "LuckyVN",
+      "shortName": "LuckyVN",
+      "ip": "luckyvn.com",
+      "host": "luckyvn.com",
+      "port": 25565,
+      "accessMode": "offline",
+      "verified": false,
+      "featured": true,
+      "country": "VN",
+      "platforms": [
+        "Java Edition 1.8–1.21+"
+      ],
+      "tags": [
+        "Skyblock",
+        "Survival",
+        "BedWars",
+        "Asia",
+        "Без ліцензії"
+      ],
+      "icon": "https://meowlab.fun/projects/luckyvn/icon.webp",
+      "website": "https://luckyvn.com",
+      "url": "https://meowlab.fun/project/luckyvn/",
+      "onlineHint": 0,
+      "tagline": "Large Asian non-licensed server for Survival, Skyblock, and minigames.",
+      "description": "Large Asian non-licensed server for Survival, Skyblock, and minigames. Connect at luckyvn.com (Java Edition 1.8–1.21+). Supports non-licensed / offline-mode Minecraft accounts.",
+      "locales": {
+        "uk": {
+          "tagline": "Великий азійський сервер без ліцензії для Survival, Skyblock та мініігор.",
+          "description": "Великий азійський сервер без ліцензії для Survival, Skyblock та мініігор. Підключення доступне за адресою luckyvn.com (Java Edition 1.8–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти)."
+        },
+        "en": {
+          "tagline": "Large Asian non-licensed server for Survival, Skyblock, and minigames.",
+          "description": "Large Asian non-licensed server for Survival, Skyblock, and minigames. Connect at luckyvn.com (Java Edition 1.8–1.21+). Supports non-licensed / offline-mode Minecraft accounts."
+        }
+      }
+    },
+    {
+      "slug": "mineberry",
+      "name": "MineBerry",
+      "shortName": "MineBerry",
+      "ip": "mc.mineberry.org",
+      "host": "mc.mineberry.org",
+      "port": 25565,
+      "accessMode": "offline",
+      "verified": false,
+      "featured": true,
+      "country": "DE",
+      "platforms": [
+        "Java Edition 1.8 - 1.20+"
+      ],
+      "tags": [
+        "server",
+        "Minecraft Server",
+        "BedWars",
+        "SkyBlock",
+        "Survival",
+        "Anarchy",
+        "Без ліцензії"
+      ],
+      "icon": "https://meowlab.fun/projects/mineberry/icon.webp",
+      "website": "https://mineberry.org",
+      "url": "https://meowlab.fun/project/mineberry/",
+      "onlineHint": 0,
+      "tagline": "High-population non-licensed server featuring BedWars, Survival, Anarchy, and SkyBlock",
+      "description": "MineBerry hosts thousands of players without requiring a paid account across BedWars, Survival, Anarchy, SkyBlock, and Duels.",
+      "locales": {
+        "uk": {
+          "tagline": "Потужна піратська мережа з тисячами гравців: BedWars, Survival, Anarchy та SkyBlock",
+          "description": "MineBerry пропонує високий онлайн без вимоги ліцензії, режими BedWars, Survival, Anarchy, SkyBlock, Duels і регулярні оновлення контенту."
+        },
+        "en": {
+          "tagline": "High-population non-licensed server featuring BedWars, Survival, Anarchy, and SkyBlock",
+          "description": "MineBerry hosts thousands of players without requiring a paid account across BedWars, Survival, Anarchy, SkyBlock, and Duels."
+        }
+      }
+    },
+    {
+      "slug": "minehub-cz",
+      "name": "MineHub.cz",
+      "shortName": "MineHub.cz",
+      "ip": "mc.minehub.cz",
+      "host": "mc.minehub.cz",
+      "port": 25565,
+      "accessMode": "offline",
+      "verified": false,
+      "featured": true,
+      "country": "CZ",
+      "platforms": [
+        "Java Edition 1.8–1.21+"
+      ],
+      "tags": [
+        "Survival",
+        "Skyblock",
+        "Prison",
+        "Czech",
+        "Без ліцензії"
+      ],
+      "icon": "https://meowlab.fun/projects/minehub-cz/icon.webp",
+      "website": "https://minehub.cz",
+      "url": "https://meowlab.fun/project/minehub-cz/",
+      "onlineHint": 0,
+      "tagline": "Czech non-licensed server featuring Survival, Skyblock, and Prison.",
+      "description": "Czech non-licensed server featuring Survival, Skyblock, and Prison. Connect at mc.minehub.cz (Java Edition 1.8–1.21+). Supports non-licensed / offline-mode Minecraft accounts.",
+      "locales": {
+        "uk": {
+          "tagline": "Чеський сервер без ліцензії з Survival, Skyblock та Prison.",
+          "description": "Чеський сервер без ліцензії з Survival, Skyblock та Prison. Підключення доступне за адресою mc.minehub.cz (Java Edition 1.8–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти)."
+        },
+        "en": {
+          "tagline": "Czech non-licensed server featuring Survival, Skyblock, and Prison.",
+          "description": "Czech non-licensed server featuring Survival, Skyblock, and Prison. Connect at mc.minehub.cz (Java Edition 1.8–1.21+). Supports non-licensed / offline-mode Minecraft accounts."
+        }
+      }
+    },
+    {
+      "slug": "minehut",
+      "name": "Minehut Network",
+      "shortName": "Minehut",
+      "ip": "minehut.com",
+      "host": "minehut.com",
+      "port": 25565,
+      "accessMode": "offline",
+      "verified": false,
+      "featured": true,
+      "country": "US",
+      "platforms": [
+        "Java Edition 1.20+",
+        "Bedrock"
+      ],
+      "tags": [
+        "server",
+        "Minecraft Server",
+        "Minehut",
+        "Хостинг",
+        "Без ліцензії",
+        "Hub"
+      ],
+      "icon": "https://meowlab.fun/projects/minehut/icon.png",
+      "website": "https://minehut.com",
+      "url": "https://meowlab.fun/project/minehut/",
+      "onlineHint": 0,
+      "tagline": "Massive server network and instant free Minecraft server creation platform",
+      "description": "Minehut is an innovative platform connecting thousands of community-hosted Minecraft servers with a central hub, allowing players to launch and play their own servers within minutes.",
+      "locales": {
+        "uk": {
+          "tagline": "Гігантська серверна мережа з можливістю створення власних серверів",
+          "description": "Minehut — інноваційна платформа, яка поєднує великий лобі-сервер та безкоштовний хостинг серверів Minecraft. Будь-який гравець може за кілька хвилин запустити власний сервер, налаштувати плагіни та запросити друзів."
+        },
+        "en": {
+          "tagline": "Massive server network and instant free Minecraft server creation platform",
+          "description": "Minehut is an innovative platform connecting thousands of community-hosted Minecraft servers with a central hub, allowing players to launch and play their own servers within minutes."
+        }
+      }
+    },
+    {
+      "slug": "mineland",
+      "name": "Mineland Network",
+      "shortName": "Mineland Network",
+      "ip": "play.mineland.net",
+      "host": "play.mineland.net",
+      "port": 25565,
+      "accessMode": "offline",
+      "verified": false,
+      "featured": true,
+      "country": "DE",
+      "platforms": [
+        "Java Edition 1.8 - 1.21+"
+      ],
+      "tags": [
+        "server",
+        "Minecraft Server",
+        "Creative+",
+        "Minigames",
+        "BedWars",
+        "Survival",
+        "Без ліцензії"
+      ],
+      "icon": "https://meowlab.fun/projects/mineland/icon.webp",
+      "website": "https://mineland.net",
+      "url": "https://meowlab.fun/project/mineland/",
+      "onlineHint": 0,
+      "tagline": "Non-licensed creative network famous for Creative+ custom game coding and minigames",
+      "description": "Mineland stands out with Creative+ where players code and publish their own minigames using visual blocks, alongside BedWars and Survival with no license required.",
+      "locales": {
+        "uk": {
+          "tagline": "Креативна мережа без ліцензії з унікальним режимом Creative+ (створення власних мініігор)",
+          "description": "Mineland відомий режимом Creative+, де гравці створюють власні мініігри за допомогою візуального кодингу блоками, а також має BedWars, SkyWars і Survival без вимоги ліцензії."
+        },
+        "en": {
+          "tagline": "Non-licensed creative network famous for Creative+ custom game coding and minigames",
+          "description": "Mineland stands out with Creative+ where players code and publish their own minigames using visual blocks, alongside BedWars and Survival with no license required."
+        }
+      }
+    },
+    {
+      "slug": "minelatino",
+      "name": "MineLatino",
+      "shortName": "MineLatino",
+      "ip": "play.minelatino.com",
+      "host": "play.minelatino.com",
+      "port": 25565,
+      "accessMode": "offline",
+      "verified": false,
+      "featured": true,
+      "country": "GLOBAL",
+      "platforms": [
+        "Java Edition 1.8–1.21+"
+      ],
+      "tags": [
+        "Survival",
+        "Skyblock",
+        "Prison",
+        "BedWars",
+        "Без ліцензії"
+      ],
+      "icon": "https://meowlab.fun/projects/minelatino/icon.webp",
+      "website": "https://minelatino.com",
+      "url": "https://meowlab.fun/project/minelatino/",
+      "onlineHint": 0,
+      "tagline": "Large Latin American non-licensed network: Survival, Skyblock, Prison, BedWars.",
+      "description": "Large Latin American non-licensed network: Survival, Skyblock, Prison, BedWars. Connect at play.minelatino.com (Java Edition 1.8–1.21+). Supports non-licensed / offline-mode Minecraft accounts.",
+      "locales": {
+        "uk": {
+          "tagline": "Велика латиноамериканська мережа без ліцензії: Survival, Skyblock, Prison, BedWars.",
+          "description": "Велика латиноамериканська мережа без ліцензії: Survival, Skyblock, Prison, BedWars. Підключення доступне за адресою play.minelatino.com (Java Edition 1.8–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти)."
+        },
+        "en": {
+          "tagline": "Large Latin American non-licensed network: Survival, Skyblock, Prison, BedWars.",
+          "description": "Large Latin American non-licensed network: Survival, Skyblock, Prison, BedWars. Connect at play.minelatino.com (Java Edition 1.8–1.21+). Supports non-licensed / offline-mode Minecraft accounts."
+        }
+      }
+    },
+    {
+      "slug": "minelegacy",
+      "name": "MineLegacy",
+      "shortName": "MineLegacy",
+      "ip": "play.minelegacy.net",
+      "host": "play.minelegacy.net",
+      "port": 25565,
+      "accessMode": "offline",
+      "verified": false,
+      "featured": true,
+      "country": "GLOBAL",
+      "platforms": [
+        "Java Edition 1.8+"
+      ],
+      "tags": [
+        "BedWars",
+        "SkyWars",
+        "Survival",
+        "Без ліцензії"
+      ],
+      "icon": "https://meowlab.fun/projects/minelegacy/icon.webp",
+      "website": "https://minelegacy.net",
+      "url": "https://meowlab.fun/project/minelegacy/",
+      "onlineHint": 0,
+      "tagline": "International non-licensed server featuring BedWars, SkyWars, and Survival.",
+      "description": "International non-licensed server featuring BedWars, SkyWars, and Survival. Connect at play.minelegacy.net (Java Edition 1.8+). Supports non-licensed / offline-mode Minecraft accounts.",
+      "locales": {
+        "uk": {
+          "tagline": "Міжнародний сервер без ліцензії з BedWars, SkyWars та Survival.",
+          "description": "Міжнародний сервер без ліцензії з BedWars, SkyWars та Survival. Підключення доступне за адресою play.minelegacy.net (Java Edition 1.8+). Сервер підтримує вхід без ліцензії (офлайн-акаунти)."
+        },
+        "en": {
+          "tagline": "International non-licensed server featuring BedWars, SkyWars, and Survival.",
+          "description": "International non-licensed server featuring BedWars, SkyWars, and Survival. Connect at play.minelegacy.net (Java Edition 1.8+). Supports non-licensed / offline-mode Minecraft accounts."
+        }
+      }
+    },
+    {
+      "slug": "minemalia",
+      "name": "MineMalia",
+      "shortName": "MineMalia",
+      "ip": "play.minemalia.com",
+      "host": "play.minemalia.com",
+      "port": 25565,
+      "accessMode": "offline",
+      "verified": false,
+      "featured": true,
+      "country": "GLOBAL",
+      "platforms": [
+        "Java Edition 1.7.2–1.21+"
+      ],
+      "tags": [
+        "Skyblock",
+        "Prison",
+        "Survival",
+        "BedWars",
+        "Без ліцензії"
+      ],
+      "icon": "https://meowlab.fun/projects/minemalia/icon.webp",
+      "website": "https://minemalia.com",
+      "url": "https://meowlab.fun/project/minemalia/",
+      "onlineHint": 0,
+      "tagline": "International non-licensed network with BedWars, Skyblock, Prison, and Survival.",
+      "description": "International non-licensed network with BedWars, Skyblock, Prison, and Survival. Connect at play.minemalia.com (Java Edition 1.7.2–1.21+). Supports non-licensed / offline-mode Minecraft accounts.",
+      "locales": {
+        "uk": {
+          "tagline": "Міжнародний сервер без ліцензії з BedWars, Skyblock, Prison та Survival.",
+          "description": "Міжнародний сервер без ліцензії з BedWars, Skyblock, Prison та Survival. Підключення доступне за адресою play.minemalia.com (Java Edition 1.7.2–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти)."
+        },
+        "en": {
+          "tagline": "International non-licensed network with BedWars, Skyblock, Prison, and Survival.",
+          "description": "International non-licensed network with BedWars, Skyblock, Prison, and Survival. Connect at play.minemalia.com (Java Edition 1.7.2–1.21+). Supports non-licensed / offline-mode Minecraft accounts."
+        }
+      }
+    },
+    {
+      "slug": "mineserwer-pl",
+      "name": "MineSerwer.pl",
+      "shortName": "MineSerwer.pl",
+      "ip": "mineserwer.pl",
+      "host": "mineserwer.pl",
+      "port": 25565,
+      "accessMode": "offline",
+      "verified": false,
+      "featured": true,
+      "country": "PL",
+      "platforms": [
+        "Java Edition 1.7.2–1.21+"
+      ],
+      "tags": [
+        "Survival",
+        "Skyblock",
+        "Creative",
+        "Polish",
+        "Без ліцензії"
+      ],
+      "icon": "https://meowlab.fun/projects/mineserwer-pl/icon.webp",
+      "website": "https://mineserwer.pl",
+      "url": "https://meowlab.fun/project/mineserwer-pl/",
+      "onlineHint": 0,
+      "tagline": "Classic Polish non-licensed server with Survival, Skyblock, and Creative.",
+      "description": "Classic Polish non-licensed server with Survival, Skyblock, and Creative. Connect at mineserwer.pl (Java Edition 1.7.2–1.21+). Supports non-licensed / offline-mode Minecraft accounts.",
+      "locales": {
+        "uk": {
+          "tagline": "Класичний польський сервер без ліцензії з Survival, Skyblock та Creative.",
+          "description": "Класичний польський сервер без ліцензії з Survival, Skyblock та Creative. Підключення доступне за адресою mineserwer.pl (Java Edition 1.7.2–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти)."
+        },
+        "en": {
+          "tagline": "Classic Polish non-licensed server with Survival, Skyblock, and Creative.",
+          "description": "Classic Polish non-licensed server with Survival, Skyblock, and Creative. Connect at mineserwer.pl (Java Edition 1.7.2–1.21+). Supports non-licensed / offline-mode Minecraft accounts."
+        }
+      }
+    },
+    {
+      "slug": "nauticmc",
+      "name": "NauticMC",
+      "shortName": "NauticMC",
+      "ip": "play.nauticmc.net",
+      "host": "play.nauticmc.net",
+      "port": 25565,
+      "accessMode": "offline",
+      "verified": false,
+      "featured": true,
+      "country": "ES",
+      "platforms": [
+        "Java Edition 1.7.2–1.21+"
+      ],
+      "tags": [
+        "Survival",
+        "Skyblock",
+        "Prison",
+        "Spanish",
+        "Без ліцензії"
+      ],
+      "icon": "https://meowlab.fun/projects/nauticmc/icon.webp",
+      "website": "https://nauticmc.net",
+      "url": "https://meowlab.fun/project/nauticmc/",
+      "onlineHint": 0,
+      "tagline": "Spanish non-licensed server featuring Survival, Skyblock, and Prison.",
+      "description": "Spanish non-licensed server featuring Survival, Skyblock, and Prison. Connect at play.nauticmc.net (Java Edition 1.7.2–1.21+). Supports non-licensed / offline-mode Minecraft accounts.",
+      "locales": {
+        "uk": {
+          "tagline": "Іспаномовний сервер без ліцензії з Survival, Skyblock та Prison.",
+          "description": "Іспаномовний сервер без ліцензії з Survival, Skyblock та Prison. Підключення доступне за адресою play.nauticmc.net (Java Edition 1.7.2–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти)."
+        },
+        "en": {
+          "tagline": "Spanish non-licensed server featuring Survival, Skyblock, and Prison.",
+          "description": "Spanish non-licensed server featuring Survival, Skyblock, and Prison. Connect at play.nauticmc.net (Java Edition 1.7.2–1.21+). Supports non-licensed / offline-mode Minecraft accounts."
+        }
+      }
+    },
+    {
+      "slug": "pika-network",
+      "name": "PikaNetwork",
+      "shortName": "PikaNetwork",
+      "ip": "play.pika-network.net",
+      "host": "play.pika-network.net",
+      "port": 25565,
+      "accessMode": "offline",
+      "verified": false,
+      "featured": true,
+      "country": "GLOBAL",
+      "platforms": [
+        "Java",
+        "Bedrock"
+      ],
+      "tags": [
+        "server",
+        "BedWars",
+        "SkyWars",
+        "OpSkyBlock",
+        "Lifesteal",
+        "No-License"
+      ],
+      "icon": "https://meowlab.fun/projects/pika-network/icon.png",
+      "website": "https://pika-network.net",
+      "url": "https://meowlab.fun/project/pika-network/",
+      "onlineHint": 0,
+      "tagline": "One of the largest international cracked/offline mode servers with BedWars, OP SkyBlock, and Lifesteal SMP.",
+      "description": "PikaNetwork is a major multiplayer server network accessible to players with or without a premium Minecraft account. Features active BedWars, Practice PvP, OP Factions, OP SkyBlock, and Lifesteal SMP with thousands of concurrent players daily.",
+      "locales": {
+        "uk": {
+          "tagline": "Один із найпопулярніших міжнародних серверів без обов'язкової ліцензії (піратський/ліцензійний) з BedWars, SkyBlock та Lifesteal.",
+          "description": "PikaNetwork — гігантський сервер міні-ігор та виживання, доступний без ліцензії Minecraft. Пропонує активні BedWars, Practice PvP, OP Factions, OpSkyBlock, Lifesteal SMP та якісну кастомну економіку з високим щоденним онлайном тисяч гравців."
+        },
+        "en": {
+          "tagline": "One of the largest international cracked/offline mode servers with BedWars, OP SkyBlock, and Lifesteal SMP.",
+          "description": "PikaNetwork is a major multiplayer server network accessible to players with or without a premium Minecraft account. Features active BedWars, Practice PvP, OP Factions, OP SkyBlock, and Lifesteal SMP with thousands of concurrent players daily."
+        }
+      }
+    },
+    {
+      "slug": "pykmc-pl",
+      "name": "PykMC.pl",
+      "shortName": "PykMC.pl",
+      "ip": "pykmc.pl",
+      "host": "pykmc.pl",
+      "port": 25565,
+      "accessMode": "offline",
+      "verified": false,
+      "featured": true,
+      "country": "PL",
+      "platforms": [
+        "Java Edition 1.8–1.21+"
+      ],
+      "tags": [
+        "Survival",
+        "BoxPvP",
+        "Earth",
+        "Polish",
+        "Без ліцензії"
+      ],
+      "icon": "https://meowlab.fun/projects/pykmc-pl/icon.webp",
+      "website": "https://pykmc.pl",
+      "url": "https://meowlab.fun/project/pykmc-pl/",
+      "onlineHint": 0,
+      "tagline": "Polish non-licensed network with EarthSMP, BoxPvP, and classic survival.",
+      "description": "Polish non-licensed network with EarthSMP, BoxPvP, and classic survival. Connect at pykmc.pl (Java Edition 1.8–1.21+). Supports non-licensed / offline-mode Minecraft accounts.",
+      "locales": {
+        "uk": {
+          "tagline": "Польський сервер без ліцензії з EarthSMP, BoxPvP та класичним виживанням.",
+          "description": "Польський сервер без ліцензії з EarthSMP, BoxPvP та класичним виживанням. Підключення доступне за адресою pykmc.pl (Java Edition 1.8–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти)."
+        },
+        "en": {
+          "tagline": "Polish non-licensed network with EarthSMP, BoxPvP, and classic survival.",
+          "description": "Polish non-licensed network with EarthSMP, BoxPvP, and classic survival. Connect at pykmc.pl (Java Edition 1.8–1.21+). Supports non-licensed / offline-mode Minecraft accounts."
+        }
+      }
+    },
+    {
+      "slug": "rapy-pl",
+      "name": "Rapy.pl",
+      "shortName": "Rapy.pl",
+      "ip": "rapy.pl",
+      "host": "rapy.pl",
+      "port": 25565,
+      "accessMode": "offline",
+      "verified": false,
+      "featured": true,
+      "country": "PL",
+      "platforms": [
+        "Java Edition 1.8–1.21+"
+      ],
+      "tags": [
+        "Survival",
+        "BoxPvP",
+        "OneBlock",
+        "Polish",
+        "Без ліцензії"
+      ],
+      "icon": "https://meowlab.fun/projects/rapy-pl/icon.webp",
+      "website": "https://rapy.pl",
+      "url": "https://meowlab.fun/project/rapy-pl/",
+      "onlineHint": 0,
+      "tagline": "Polish non-licensed server with BoxPvP, OneBlock, Survival, and events.",
+      "description": "Polish non-licensed server with BoxPvP, OneBlock, Survival, and events. Connect at rapy.pl (Java Edition 1.8–1.21+). Supports non-licensed / offline-mode Minecraft accounts.",
+      "locales": {
+        "uk": {
+          "tagline": "Польський сервер без ліцензії з BoxPvP, OneBlock, Survival та івентами.",
+          "description": "Польський сервер без ліцензії з BoxPvP, OneBlock, Survival та івентами. Підключення доступне за адресою rapy.pl (Java Edition 1.8–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти)."
+        },
+        "en": {
+          "tagline": "Polish non-licensed server with BoxPvP, OneBlock, Survival, and events.",
+          "description": "Polish non-licensed server with BoxPvP, OneBlock, Survival, and events. Connect at rapy.pl (Java Edition 1.8–1.21+). Supports non-licensed / offline-mode Minecraft accounts."
+        }
+      }
+    },
+    {
+      "slug": "rinaorc",
+      "name": "Rinaorc",
+      "shortName": "Rinaorc",
+      "ip": "play.rinaorc.com",
+      "host": "play.rinaorc.com",
+      "port": 25565,
+      "accessMode": "offline",
+      "verified": false,
+      "featured": true,
+      "country": "FR",
+      "platforms": [
+        "Java Edition 1.8–1.21+"
+      ],
+      "tags": [
+        "Minigames",
+        "BedWars",
+        "Skyblock",
+        "Без ліцензії"
+      ],
+      "icon": "https://meowlab.fun/projects/rinaorc/icon.webp",
+      "website": "https://rinaorc.com",
+      "url": "https://meowlab.fun/project/rinaorc/",
+      "onlineHint": 0,
+      "tagline": "Large French non-licensed minigames network with BedWars, Practice, and Skyblock.",
+      "description": "Large French non-licensed minigames network with BedWars, Practice, and Skyblock. Connect at play.rinaorc.com (Java Edition 1.8–1.21+). Supports non-licensed / offline-mode Minecraft accounts.",
+      "locales": {
+        "uk": {
+          "tagline": "Великий франкомовний сервер мініігор, BedWars, Practice та Skyblock без ліцензії.",
+          "description": "Великий франкомовний сервер мініігор, BedWars, Practice та Skyblock без ліцензії. Підключення доступне за адресою play.rinaorc.com (Java Edition 1.8–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти)."
+        },
+        "en": {
+          "tagline": "Large French non-licensed minigames network with BedWars, Practice, and Skyblock.",
+          "description": "Large French non-licensed minigames network with BedWars, Practice, and Skyblock. Connect at play.rinaorc.com (Java Edition 1.8–1.21+). Supports non-licensed / offline-mode Minecraft accounts."
+        }
+      }
+    },
+    {
+      "slug": "supercraft-es",
+      "name": "SuperCraft",
+      "shortName": "SuperCraft",
+      "ip": "mc.supercraft.es",
+      "host": "mc.supercraft.es",
+      "port": 25565,
+      "accessMode": "offline",
+      "verified": false,
+      "featured": true,
+      "country": "ES",
+      "platforms": [
+        "Java Edition 1.7.2–1.21+"
+      ],
+      "tags": [
+        "Survival",
+        "Skyblock",
+        "Prison",
+        "Без ліцензії"
+      ],
+      "icon": "https://meowlab.fun/projects/supercraft-es/icon.webp",
+      "website": "https://supercraft.es",
+      "url": "https://meowlab.fun/project/supercraft-es/",
+      "onlineHint": 0,
+      "tagline": "Spanish non-licensed server featuring Survival, Skyblock, and Prison.",
+      "description": "Spanish non-licensed server featuring Survival, Skyblock, and Prison. Connect at mc.supercraft.es (Java Edition 1.7.2–1.21+). Supports non-licensed / offline-mode Minecraft accounts.",
+      "locales": {
+        "uk": {
+          "tagline": "Іспанський сервер без ліцензії з Survival, Skyblock та Prison.",
+          "description": "Іспанський сервер без ліцензії з Survival, Skyblock та Prison. Підключення доступне за адресою mc.supercraft.es (Java Edition 1.7.2–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти)."
+        },
+        "en": {
+          "tagline": "Spanish non-licensed server featuring Survival, Skyblock, and Prison.",
+          "description": "Spanish non-licensed server featuring Survival, Skyblock, and Prison. Connect at mc.supercraft.es (Java Edition 1.7.2–1.21+). Supports non-licensed / offline-mode Minecraft accounts."
+        }
+      }
+    },
+    {
+      "slug": "survival-games-cz",
+      "name": "Survival-Games.cz",
+      "shortName": "Survival-Games.cz",
+      "ip": "play.survival-games.cz",
+      "host": "play.survival-games.cz",
+      "port": 25565,
+      "accessMode": "offline",
+      "verified": false,
+      "featured": true,
+      "country": "CZ",
+      "platforms": [
+        "Java Edition 1.7.2–1.21+"
+      ],
+      "tags": [
+        "Minigames",
+        "Survival",
+        "BedWars",
+        "Czech",
+        "Без ліцензії"
+      ],
+      "icon": "https://meowlab.fun/projects/survival-games-cz/icon.webp",
+      "website": "https://survival-games.cz",
+      "url": "https://meowlab.fun/project/survival-games-cz/",
+      "onlineHint": 0,
+      "tagline": "Czech-Slovak non-licensed network with BedWars, minigames, and Survival.",
+      "description": "Czech-Slovak non-licensed network with BedWars, minigames, and Survival. Connect at play.survival-games.cz (Java Edition 1.7.2–1.21+). Supports non-licensed / offline-mode Minecraft accounts.",
+      "locales": {
+        "uk": {
+          "tagline": "Чесько-словацький сервер мініігор, BedWars та Survival без ліцензії.",
+          "description": "Чесько-словацький сервер мініігор, BedWars та Survival без ліцензії. Підключення доступне за адресою play.survival-games.cz (Java Edition 1.7.2–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти)."
+        },
+        "en": {
+          "tagline": "Czech-Slovak non-licensed network with BedWars, minigames, and Survival.",
+          "description": "Czech-Slovak non-licensed network with BedWars, minigames, and Survival. Connect at play.survival-games.cz (Java Edition 1.7.2–1.21+). Supports non-licensed / offline-mode Minecraft accounts."
+        }
+      }
+    },
+    {
+      "slug": "tabmc-pl",
+      "name": "TabMC.pl",
+      "shortName": "TabMC.pl",
+      "ip": "tabmc.pl",
+      "host": "tabmc.pl",
+      "port": 25565,
+      "accessMode": "offline",
+      "verified": false,
+      "featured": true,
+      "country": "PL",
+      "platforms": [
+        "Java Edition 1.8–1.21+"
+      ],
+      "tags": [
+        "Survival",
+        "BoxPvP",
+        "Skyblock",
+        "Polish",
+        "Без ліцензії"
+      ],
+      "icon": "https://meowlab.fun/projects/tabmc-pl/icon.webp",
+      "website": "https://tabmc.pl",
+      "url": "https://meowlab.fun/project/tabmc-pl/",
+      "onlineHint": 0,
+      "tagline": "Popular Polish non-licensed server offering Survival, BoxPvP, and Skyblock.",
+      "description": "Popular Polish non-licensed server offering Survival, BoxPvP, and Skyblock. Connect at tabmc.pl (Java Edition 1.8–1.21+). Supports non-licensed / offline-mode Minecraft accounts.",
+      "locales": {
+        "uk": {
+          "tagline": "Популярний польський сервер без ліцензії з Survival, BoxPvP та Skyblock.",
+          "description": "Популярний польський сервер без ліцензії з Survival, BoxPvP та Skyblock. Підключення доступне за адресою tabmc.pl (Java Edition 1.8–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти)."
+        },
+        "en": {
+          "tagline": "Popular Polish non-licensed server offering Survival, BoxPvP, and Skyblock.",
+          "description": "Popular Polish non-licensed server offering Survival, BoxPvP, and Skyblock. Connect at tabmc.pl (Java Edition 1.8–1.21+). Supports non-licensed / offline-mode Minecraft accounts."
+        }
+      }
+    },
+    {
+      "slug": "twerion",
+      "name": "Twerion",
+      "shortName": "Twerion",
+      "ip": "twerion.net",
+      "host": "twerion.net",
+      "port": 25565,
+      "accessMode": "offline",
+      "verified": false,
+      "featured": true,
+      "country": "DE",
+      "platforms": [
+        "Java Edition 1.7.2–1.21+"
+      ],
+      "tags": [
+        "BedWars",
+        "Minigames",
+        "PvP",
+        "German",
+        "Без ліцензії"
+      ],
+      "icon": "https://meowlab.fun/projects/twerion/icon.webp",
+      "website": "https://twerion.net",
+      "url": "https://meowlab.fun/project/twerion/",
+      "onlineHint": 0,
+      "tagline": "German minigames and BedWars network supporting non-licensed players.",
+      "description": "German minigames and BedWars network supporting non-licensed players. Connect at twerion.net (Java Edition 1.7.2–1.21+). Supports non-licensed / offline-mode Minecraft accounts.",
+      "locales": {
+        "uk": {
+          "tagline": "Німецький сервер мініігор і BedWars із підтримкою входу без ліцензії.",
+          "description": "Німецький сервер мініігор і BedWars із підтримкою входу без ліцензії. Підключення доступне за адресою twerion.net (Java Edition 1.7.2–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти)."
+        },
+        "en": {
+          "tagline": "German minigames and BedWars network supporting non-licensed players.",
+          "description": "German minigames and BedWars network supporting non-licensed players. Connect at twerion.net (Java Edition 1.7.2–1.21+). Supports non-licensed / offline-mode Minecraft accounts."
+        }
+      }
+    },
+    {
+      "slug": "universocraft",
+      "name": "UniversoCraft",
+      "shortName": "UniversoCraft",
+      "ip": "mc.universocraft.com",
+      "host": "mc.universocraft.com",
+      "port": 25565,
+      "accessMode": "offline",
+      "verified": false,
+      "featured": true,
+      "country": "ES",
+      "platforms": [
+        "Java Edition 1.8 - 1.21+"
+      ],
+      "tags": [
+        "server",
+        "Minecraft Server",
+        "BedWars",
+        "SkyWars",
+        "EggWars",
+        "Survival",
+        "Без ліцензії"
+      ],
+      "icon": "https://meowlab.fun/projects/universocraft/icon.webp",
+      "website": "https://www.universocraft.com",
+      "url": "https://meowlab.fun/project/universocraft/",
+      "onlineHint": 0,
+      "tagline": "Massive non-licensed minigame network with BedWars, SkyWars, EggWars, and ArenaPvP",
+      "description": "UniversoCraft is one of the largest cracked-friendly Minecraft networks worldwide, featuring thousands of concurrent players across BedWars, SkyWars, Survival, and ArenaPvP.",
+      "locales": {
+        "uk": {
+          "tagline": "Величезна мережа мініігор без ліцензії: BedWars, SkyWars, EggWars, Survival та ArenaPvP",
+          "description": "UniversoCraft — одна з найбільших неліцензійних мереж Minecraft у світі з тисячами гравців онлайн, величезним вибором мініігор, Survival, SkyBlock та ArenaPvP."
+        },
+        "en": {
+          "tagline": "Massive non-licensed minigame network with BedWars, SkyWars, EggWars, and ArenaPvP",
+          "description": "UniversoCraft is one of the largest cracked-friendly Minecraft networks worldwide, featuring thousands of concurrent players across BedWars, SkyWars, Survival, and ArenaPvP."
+        }
+      }
+    },
+    {
+      "slug": "zonecraft",
+      "name": "ZoneCraft",
+      "shortName": "ZoneCraft",
+      "ip": "play.zonecraft.es",
+      "host": "play.zonecraft.es",
+      "port": 25565,
+      "accessMode": "offline",
+      "verified": false,
+      "featured": true,
+      "country": "ES",
+      "platforms": [
+        "Java Edition 1.8–1.21+"
+      ],
+      "tags": [
+        "Survival",
+        "Skyblock",
+        "BedWars",
+        "Spanish",
+        "Без ліцензії"
+      ],
+      "icon": "https://meowlab.fun/projects/zonecraft/icon.webp",
+      "website": "https://zonecraft.es",
+      "url": "https://meowlab.fun/project/zonecraft/",
+      "onlineHint": 0,
+      "tagline": "Spanish non-licensed server with Survival, Skyblock, and minigames.",
+      "description": "Spanish non-licensed server with Survival, Skyblock, and minigames. Connect at play.zonecraft.es (Java Edition 1.8–1.21+). Supports non-licensed / offline-mode Minecraft accounts.",
+      "locales": {
+        "uk": {
+          "tagline": "Іспанський сервер без ліцензії з Survival, Skyblock та мінііграми.",
+          "description": "Іспанський сервер без ліцензії з Survival, Skyblock та мінііграми. Підключення доступне за адресою play.zonecraft.es (Java Edition 1.8–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти)."
+        },
+        "en": {
+          "tagline": "Spanish non-licensed server with Survival, Skyblock, and minigames.",
+          "description": "Spanish non-licensed server with Survival, Skyblock, and minigames. Connect at play.zonecraft.es (Java Edition 1.8–1.21+). Supports non-licensed / offline-mode Minecraft accounts."
+        }
+      }
+    },
+    {
+      "slug": "cherry-craft",
+      "name": "Cherry Craft",
+      "shortName": "Cherry Craft",
+      "ip": "as.cherrycraft.fun",
+      "host": "as.cherrycraft.fun",
+      "port": 25565,
+      "accessMode": "offline",
+      "verified": false,
+      "featured": false,
+      "country": "IN",
+      "platforms": [
+        "Java Edition"
+      ],
+      "tags": [
+        "Cracked",
+        "Adventure",
+        "Arena",
+        "Casual",
+        "Economy",
+        "Jobs",
+        "Parkour",
+        "PvP"
+      ],
+      "icon": "https://minecraft-mp.com/images/favicon/361668.png?ts=1791556990",
+      "website": "",
+      "url": "https://meowlab.fun/category/server/?q=as.cherrycraft.fun",
+      "onlineHint": 233,
+      "tagline": "🍒 CherryCraft 🍒 IP: cherrycraft.fun Welcome to CherryCraft — a cracked Minecraft server with something for everyone! No premium account? No problem —...",
+      "description": "🍒 CherryCraft 🍒 IP: cherrycraft.fun Welcome to CherryCraft — a cracked Minecraft server with something for everyone! No premium account? No problem —..."
+    },
+    {
+      "slug": "fatalmc",
+      "name": "FatalMC",
+      "shortName": "FatalMC",
+      "ip": "mc.fatalmc.org",
+      "host": "mc.fatalmc.org",
+      "port": 25565,
+      "accessMode": "offline",
+      "verified": false,
+      "featured": false,
+      "country": "GLOBAL",
+      "platforms": [
+        "Java Edition"
+      ],
+      "tags": [
+        "Cracked",
+        "Arena",
+        "Discord",
+        "Hardcore",
+        "LifeSteal",
+        "PvE",
+        "PvP",
+        "Ranks"
+      ],
+      "icon": "https://minecraft-mp.com/images/favicon/338725.png?ts=1781071287",
+      "website": "",
+      "url": "https://meowlab.fun/category/server/?q=mc.fatalmc.org",
+      "onlineHint": 103,
+      "tagline": "FatalMC is a high quality cracked Network. Our main focus is our Lifesteal mode, as well as our FFA Mode. We plan to add additional modes in the near...",
+      "description": "FatalMC is a high quality cracked Network. Our main focus is our Lifesteal mode, as well as our FFA Mode. We plan to add additional modes in the near..."
+    },
+    {
+      "slug": "pixelmc",
+      "name": "PixelMC",
+      "shortName": "PixelMC",
+      "ip": "pixel-mc.net",
+      "host": "pixel-mc.net",
+      "port": 25565,
+      "accessMode": "offline",
+      "verified": false,
+      "featured": false,
+      "country": "FR",
+      "platforms": [
+        "Java Edition",
+        "Bedrock Edition"
+      ],
+      "tags": [
+        "Cracked",
+        "Adventure",
+        "Cross-Play",
+        "Minigames",
+        "OneBlock",
+        "Parkour",
+        "Practice",
+        "PvP"
+      ],
+      "icon": "https://minecraft-mp.com/images/favicon/348604.png?ts=1796913336",
+      "website": "",
+      "url": "https://meowlab.fun/category/server/?q=pixel-mc.net",
+      "onlineHint": 202,
+      "tagline": "We are happy to welcome you! To our cracked/premium minecraft server! PixelMC, this server have an amazing minecraft and gaming community. Can't wait...",
+      "description": "We are happy to welcome you! To our cracked/premium minecraft server! PixelMC, this server have an amazing minecraft and gaming community. Can't wait..."
+    },
+    {
+      "slug": "steadfastsmp-family-friendly-vanilla",
+      "name": "SteadfastSMP | Family Friendly | Vanilla+",
+      "shortName": "SteadfastSMP | Family Friendly |",
+      "ip": "steadfastsmp.com",
+      "host": "steadfastsmp.com",
+      "port": 25565,
+      "accessMode": "offline",
+      "verified": false,
+      "featured": false,
+      "country": "GLOBAL",
+      "platforms": [
+        "Java Edition",
+        "Bedrock Edition"
+      ],
+      "tags": [
+        "Cracked",
+        "Casual",
+        "Cross-Play",
+        "Discord",
+        "Economy",
+        "Land Claim",
+        "Paper",
+        "Semi-Vanilla"
+      ],
+      "icon": "https://minecraft-mp.com/images/favicon/354694.png?ts=1791951344",
+      "website": "",
+      "url": "https://meowlab.fun/category/server/?q=steadfastsmp.com",
+      "onlineHint": 15,
+      "tagline": "STEADFAST MARKETS We built our own economy plugin. Deposit items, set your prices, and anyone can buy instantly - even when you're offline. Buyers...",
+      "description": "STEADFAST MARKETS We built our own economy plugin. Deposit items, set your prices, and anyone can buy instantly - even when you're offline. Buyers..."
+    },
+    {
+      "slug": "blockademc",
+      "name": "BlockadeMC",
+      "shortName": "BlockadeMC",
+      "ip": "play.blockademc.org",
+      "host": "play.blockademc.org",
+      "port": 25565,
+      "accessMode": "offline",
+      "verified": false,
+      "featured": false,
+      "country": "FR",
+      "platforms": [
+        "Java Edition"
+      ],
+      "tags": [
+        "Cracked",
+        "BedWars",
+        "Casual",
+        "City",
+        "Discord",
+        "Economy",
+        "Events",
+        "Faction"
+      ],
+      "icon": "https://minecraft-mp.com/images/favicon/364130.png?ts=1797634334",
+      "website": "",
+      "url": "https://meowlab.fun/category/server/?q=play.blockademc.org",
+      "onlineHint": 0,
+      "tagline": "BlockadeMC is a full Minecraft network: one IP, a whole lineup of gamemodes. Cracked and premium players are both welcome, on Java 1.8 and up....",
+      "description": "BlockadeMC is a full Minecraft network: one IP, a whole lineup of gamemodes. Cracked and premium players are both welcome, on Java 1.8 and up...."
+    },
+    {
+      "slug": "guildcraft",
+      "name": "Guildcraft",
+      "shortName": "Guildcraft",
+      "ip": "play.guildcraft.net",
+      "host": "play.guildcraft.net",
+      "port": 25565,
+      "accessMode": "offline",
+      "verified": false,
+      "featured": false,
+      "country": "DE",
+      "platforms": [
+        "Java Edition"
+      ],
+      "tags": [
+        "Cracked",
+        "Faction",
+        "KitPvP",
+        "Prison",
+        "Skyblock",
+        "Survival"
+      ],
+      "icon": "https://minecraft-mp.com/images/favicon/339750.png?ts=1777286829",
+      "website": "",
+      "url": "https://meowlab.fun/category/server/?q=play.guildcraft.net",
+      "onlineHint": 0,
+      "tagline": "GuildCraft Network is one of the largest offline-mode Minecraft server there is. We offer many different games with our custom made plugins and maps....",
+      "description": "GuildCraft Network is one of the largest offline-mode Minecraft server there is. We offer many different games with our custom made plugins and maps...."
+    },
+    {
+      "slug": "ekora-mc",
+      "name": "Ekora MC",
+      "shortName": "Ekora MC",
+      "ip": "play.ekoramc.fun",
+      "host": "play.ekoramc.fun",
+      "port": 25565,
+      "accessMode": "offline",
+      "verified": false,
+      "featured": false,
+      "country": "TR",
+      "platforms": [
+        "Java Edition"
+      ],
+      "tags": [
+        "Cracked",
+        "BoxPvP",
+        "Creative",
+        "Discord",
+        "Events",
+        "KitPvP",
+        "Skyblock",
+        "Skywars"
+      ],
+      "icon": "https://minecraft-mp.com/images/favicon/367116.png?ts=1797667830",
+      "website": "",
+      "url": "https://meowlab.fun/category/server/?q=play.ekoramc.fun",
+      "onlineHint": 0,
+      "tagline": "Merhaba! Ekora MC Arkadaşlarınla oynayabileceğin Cracked bir suncudur. SkyBlock SMP Towny MiniGame Parkur Duels gibi oyun türleri mevcuttur. Hile...",
+      "description": "Merhaba! Ekora MC Arkadaşlarınla oynayabileceğin Cracked bir suncudur. SkyBlock SMP Towny MiniGame Parkur Duels gibi oyun türleri mevcuttur. Hile..."
+    },
+    {
+      "slug": "vanillamc",
+      "name": "VanillaMC",
+      "shortName": "VanillaMC",
+      "ip": "vanillamc.org",
+      "host": "vanillamc.org",
+      "port": 25565,
+      "accessMode": "offline",
+      "verified": false,
+      "featured": false,
+      "country": "GLOBAL",
+      "platforms": [
+        "Java Edition"
+      ],
+      "tags": [
+        "Cracked",
+        "Faction",
+        "PvE",
+        "PvP",
+        "Semi-Vanilla",
+        "SMP",
+        "Vanilla"
+      ],
+      "icon": "https://minecraft-mp.com/images/favicon/364409.png?ts=1790358433",
+      "website": "",
+      "url": "https://meowlab.fun/category/server/?q=vanillamc.org",
+      "onlineHint": 26,
+      "tagline": "Vanilla Network is a cracked Minecraft network featuring 1.8 Factions PvP and 1.21 Survival! Join now to build your clan, dominate the economy with...",
+      "description": "Vanilla Network is a cracked Minecraft network featuring 1.8 Factions PvP and 1.21 Survival! Join now to build your clan, dominate the economy with..."
+    },
+    {
+      "slug": "mysticraft",
+      "name": "MystiCraft",
+      "shortName": "MystiCraft",
+      "ip": "play.mysticraft.xyz",
+      "host": "play.mysticraft.xyz",
+      "port": 25565,
+      "accessMode": "offline",
+      "verified": false,
+      "featured": false,
+      "country": "DE",
+      "platforms": [
+        "Java Edition"
+      ],
+      "tags": [
+        "Cracked",
+        "Adventure",
+        "LifeSteal",
+        "PvP",
+        "SMP",
+        "Vanilla"
+      ],
+      "icon": "https://minecraft-mp.com/images/favicon/334842.png?ts=1776907617",
+      "website": "",
+      "url": "https://meowlab.fun/category/server/?q=play.mysticraft.xyz",
+      "onlineHint": 492,
+      "tagline": "Introducing MystiCraft, A cracked and free to play minecraft network which supports both Java & Bedrock with version support from 1.16 to the latest....",
+      "description": "Introducing MystiCraft, A cracked and free to play minecraft network which supports both Java & Bedrock with version support from 1.16 to the latest...."
+    },
+    {
+      "slug": "vortex-network",
+      "name": "Vortex Network",
+      "shortName": "Vortex Network",
+      "ip": "162.19.19.168",
+      "host": "162.19.19.168",
+      "port": 25565,
+      "accessMode": "offline",
+      "verified": false,
+      "featured": false,
+      "country": "GLOBAL",
+      "platforms": [
+        "Java Edition"
+      ],
+      "tags": [
+        "Cracked",
+        "Prison",
+        "Ranks"
+      ],
+      "icon": "https://minecraft-mp.com/images/favicon/364452.png?ts=1796296581",
+      "website": "",
+      "url": "https://meowlab.fun/category/server/?q=162.19.19.168",
+      "onlineHint": 6,
+      "tagline": "Vortex Network (CRACKED) As of currently, we have two unique gamemodes: Prisons and Skyblock. Both give a balanced and unique experience that is...",
+      "description": "Vortex Network (CRACKED) As of currently, we have two unique gamemodes: Prisons and Skyblock. Both give a balanced and unique experience that is..."
+    }
+  ]
+}
