@@ -1,0 +1,40 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <groupId>fun.meowlab</groupId>
+  <artifactId>meowlab-server-api</artifactId>
+  <version>1.0.0</version>
+  <packaging>jar</packaging>
+
+  <name>MeowLab Server API SDK</name>
+  <description>Official zero-dependency Java / Kotlin SDK for MeowLab Open API — query 1,235+ real online Minecraft servers and check project safety status.</description>
+  <url>https://meowlab.fun/api/</url>
+
+  <licenses>
+    <license>
+      <name>GNU General Public License v3.0</name>
+      <url>https://www.gnu.org/licenses/gpl-3.0.txt</url>
+    </license>
+  </licenses>
+
+  <scm>
+    <url>https://github.com/BANSAFAn/mewolab-server-api</url>
+    <connection>scm:git:https://github.com/BANSAFAn/mewolab-server-api.git</connection>
+  </scm>
+
+  <properties>
+    <maven.compiler.source>11</maven.compiler.source>
+    <maven.compiler.target>11</maven.compiler.target>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+  </properties>
+
+  <distributionManagement>
+    <repository>
+      <id>github</id>
+      <name>GitHub Packages</name>
+      <url>https://maven.pkg.github.com/BANSAFAn/mewolab-server-api</url>
+    </repository>
+  </distributionManagement>
+</project>

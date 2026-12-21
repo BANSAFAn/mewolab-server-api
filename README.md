@@ -1,122 +1,145 @@
-# MeowLab Server API & SDK (`meowlab-server-api`)
+# MeowLab Server API & Multi-Language SDK (`meowlab-server-api`)
 
-> Official zero-dependency **JavaScript / TypeScript (npm)** and **Python** client library for the **MeowLab Open API** — instant access to **1,235+ verified online Minecraft servers** and the **MeowLab Project Safety Index** (launchers, mods, clients, servers).
+> Official multi-language client libraries & Docker image for the **MeowLab Open API** — instant access to **1,235+ real online Minecraft servers** (licensed & offline, 15 languages) and the **MeowLab Project Safety Index** (launchers, mods, clients, servers).
 
 [![API](https://img.shields.io/badge/Live%20API-meowlab.fun%2Fapi-f59e0b?style=flat-square)](https://meowlab.fun/api/)
 [![License](https://img.shields.io/badge/License-GPL--3.0-22c55e?style=flat-square)](https://github.com/BANSAFAn/mewolab-server-api)
-[![Zero Dependencies](https://img.shields.io/badge/Dependencies-0-blue?style=flat-square)](https://github.com/BANSAFAn/mewolab-server-api)
+[![Languages](https://img.shields.io/badge/SDKs-JS%2FTS%20%7C%20Python%20%7C%20C%23%20%7C%20Java%20%7C%20Go%20%7C%20Rust%20%7C%20Docker-3b82f6?style=flat-square)](https://github.com/BANSAFAn/mewolab-server-api)
 
 ---
 
-## What is this library?
+## Supported Package Registries & Languages
 
-`meowlab-server-api` is a lightweight SDK designed for **Minecraft launchers** (such as XMCL, Prism forks, custom Electron/Node launchers), **Discord bots**, **web dashboards**, and **community tools**.
-
-Instead of writing manual `fetch()` wrappers, query builders, timeouts, and caching logic, this package gives you:
-- **1,235+ real online Minecraft servers** — filterable by access mode (`license` vs `offline`/cracked), country, tags, search query, verified/featured status, pagination, and **15 UI languages**.
-- **MeowLab Safety Index** — check whether a Minecraft launcher, mod, client, or server is `verified`, `dangerous`, or `unverified` in one function call.
-- **Built-in in-memory TTL cache & request timeouts** — fast responses with zero extra load on your app.
-- **Zero runtime dependencies** — uses native `fetch`, supports **ESM + CommonJS + full TypeScript `.d.ts` types**, works in Node.js 18+, Electron, Cloudflare Workers, Bun, Deno, and browsers.
+| Ecosystem | Package / Image | Install / Run |
+| :--- | :--- | :--- |
+| **npm** (JS / TS) | `@bansafan/meowlab-server-api` | `npm install github:BANSAFAn/mewolab-server-api` |
+| **pnpm** (JS / TS) | `@bansafan/meowlab-server-api` | `pnpm add github:BANSAFAn/mewolab-server-api` |
+| **Docker** (GHCR) | `ghcr.io/bansafan/meowlab-server-api` | `docker run -p 3000:3000 ghcr.io/bansafan/meowlab-server-api:latest` |
+| **NuGet** (C# / .NET 8) | `MeowLab.ServerApi` | `dotnet add package MeowLab.ServerApi` (GitHub NuGet) |
+| **Apache Maven** (Java / Kotlin) | `fun.meowlab:meowlab-server-api:1.0.0` | Maven / Gradle via GitHub Packages |
+| **Python** (pip) | `meowlab-server-api` | `pip install "git+https://github.com/BANSAFAn/mewolab-server-api.git#subdirectory=packages/python"` |
+| **Go** | `github.com/BANSAFAn/mewolab-server-api/packages/go` | `go get github.com/BANSAFAn/mewolab-server-api/packages/go` |
+| **Rust** (Cargo) | `meowlab-server-api` | `cargo add --git https://github.com/BANSAFAn/mewolab-server-api` |
 
 ---
 
-## Installation
+## 1. JavaScript / TypeScript (`npm` / `pnpm`)
 
-### npm (via GitHub)
 ```bash
+# pnpm
+pnpm add github:BANSAFAn/mewolab-server-api
+# or npm
 npm install github:BANSAFAn/mewolab-server-api
+# or GitHub Packages
+pnpm add @bansafan/meowlab-server-api --registry=https://npm.pkg.github.com
 ```
-
-### GitHub Packages (`@bansafan/meowlab-server-api`)
-```bash
-npm install @bansafan/meowlab-server-api --registry=https://npm.pkg.github.com
-```
-
-### npmjs.com (once published)
-```bash
-npm install meowlab-server-api
-```
-
-### Python (pip)
-```bash
-pip install "git+https://github.com/BANSAFAn/mewolab-server-api.git#subdirectory=packages/python"
-```
-
----
-
-## Quick Start (JavaScript / TypeScript)
 
 ```ts
-import {
-  getServers,
-  getServerBySlug,
-  searchServers,
-  getSafetyIndex,
-  checkProjectSafety,
-  createMeowLabClient,
-} from 'meowlab-server-api';
+import { getServers, getServerBySlug, checkProjectSafety, createMeowLabClient } from 'meowlab-server-api';
 
-// 1. Fetch licensed servers (compact mode, English)
-const { total, servers } = await getServers({
-  mode: 'license',
-  lang: 'en',
-  compact: true,
-  limit: 20,
-});
-console.log(`Loaded ${servers.length} of ${total} servers`);
-
-// 2. Fetch offline / non-premium servers
-const offline = await getServers({ mode: 'offline', limit: 20, compact: true });
-
-// 3. Look up a single server by slug
+const { total, servers } = await getServers({ mode: 'license', lang: 'en', compact: true, limit: 20 });
 const srv = await getServerBySlug('2b2t');
-console.log(srv?.ip, srv?.playersOnline);
-
-// 4. Search servers by keyword
-const anarchy = await searchServers('anarchy', { limit: 10 });
-
-// 5. Check launcher / mod / server safety status
 const safety = await checkProjectSafety('xmcl');
-console.log(safety?.status); // "verified" | "dangerous" | "unverified"
-
-// 6. Reusable client with built-in 60s in-memory cache
 const client = createMeowLabClient({ lang: 'uk', cacheTtlMs: 60_000 });
-const uaServers = await client.getServers({ country: 'UA', limit: 20 });
-```
-
-### CommonJS (`require`)
-```js
-const { getServers, checkProjectSafety } = require('meowlab-server-api');
 ```
 
 ---
 
-## API Reference
+## 2. Docker (Self-Hosted Local Mirror / Proxy)
 
-| Function | Description |
-| :--- | :--- |
-| `getServers(options?)` | Fetch servers from `/api/servers` with optional filters (`mode`, `country`, `lang`, `tag`, `q`, `verified`, `featured`, `compact`, `limit`, `offset`). |
-| `getServerBySlug(slug, options?)` | Find a single server by its unique slug (e.g. `'2b2t'`, `'hypixel'`). |
-| `searchServers(query, options?)` | Shorthand search across server names, IPs, slugs, and tags. |
-| `getSafetyIndex(options?)` | Fetch the MeowLab safety index from `/api/safety` (`status`, `category`, `slug`, `q`). |
-| `checkProjectSafety(slug, options?)` | Look up safety status (`verified` / `dangerous` / `unverified`) for a single project slug. |
-| `createMeowLabClient(config?)` | Create an isolated client with custom `baseUrl`, default `lang`, `timeoutMs`, `cacheTtlMs`, and `clearCache()`. |
+Run a lightweight Alpine container serving all 1,235+ servers locally with full filtering (`?mode=`, `?lang=`, `?country=`, `?q=`, `?limit=`, `?compact=1`):
+
+```bash
+docker run -d -p 3000:3000 --name meowlab-api ghcr.io/bansafan/meowlab-server-api:latest
+curl "http://localhost:3000/api/servers?mode=license&limit=10&compact=1"
+```
 
 ---
 
-## Quick Start (Python)
+## 3. C# / .NET (`NuGet`)
+
+```bash
+dotnet nuget add source https://nuget.pkg.github.com/BANSAFAn/index.json --name github
+dotnet add package MeowLab.ServerApi
+```
+
+```csharp
+using MeowLab.ServerApi;
+
+using var client = new MeowLabClient();
+var res = await client.GetServersAsync(mode: "license", lang: "en", limit: 20);
+var safety = await client.CheckProjectSafetyAsync("xmcl");
+```
+
+---
+
+## 4. Java / Kotlin (`Apache Maven`)
+
+```xml
+<repository>
+  <id>github</id>
+  <url>https://maven.pkg.github.com/BANSAFAn/mewolab-server-api</url>
+</repository>
+
+<dependency>
+  <groupId>fun.meowlab</groupId>
+  <artifactId>meowlab-server-api</artifactId>
+  <version>1.0.0</version>
+</dependency>
+```
+
+```java
+import fun.meowlab.api.MeowLabClient;
+
+var client = new MeowLabClient();
+String serversJson = client.getServersJson("license", "en", 20, 0);
+String safetyJson = client.checkProjectSafetyJson("xmcl");
+```
+
+---
+
+## 5. Python (`pip`)
 
 ```python
 from meowlab_server_api import get_servers, get_server_by_slug, check_project_safety
 
 data = get_servers(mode="license", lang="en", compact=True, limit=10)
-print(data["total"], len(data["servers"]))
-
 srv = get_server_by_slug("2b2t")
-print(srv["ip"])
-
 safety = check_project_safety("xmcl")
-print(safety["status"])
+```
+
+---
+
+## 6. Go
+
+```go
+package main
+
+import (
+    "context"
+    "fmt"
+    meowlab "github.com/BANSAFAn/mewolab-server-api/packages/go"
+)
+
+func main() {
+    client := meowlab.NewClient("")
+    res, _ := client.GetServers(context.Background(), meowlab.ServersOptions{Mode: "license", Limit: 10, Compact: true})
+    fmt.Println(res.Total, len(res.Servers))
+}
+```
+
+---
+
+## 7. Rust (`Cargo`)
+
+```toml
+[dependencies]
+meowlab-server-api = { git = "https://github.com/BANSAFAn/mewolab-server-api" }
+```
+
+```rust
+let client = meowlab_server_api::MeowLabClient::default();
+let res = client.get_servers(Some("license"), Some("en"), Some(10)).await?;
 ```
 
 ---

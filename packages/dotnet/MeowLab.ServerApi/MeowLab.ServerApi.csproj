@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <PackageId>MeowLab.ServerApi</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>Baneronetwo (MeowLab)</Authors>
+    <Company>MeowLab</Company>
+    <Description>Official zero-dependency .NET / C# SDK for MeowLab Open API — query 1,235+ real online Minecraft servers and verify project safety status.</Description>
+    <PackageTags>minecraft;minecraft-servers;meowlab;launcher;api;sdk</PackageTags>
+    <PackageLicenseExpression>GPL-3.0-or-later</PackageLicenseExpression>
+    <PackageProjectUrl>https://meowlab.fun/api/</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/BANSAFAn/mewolab-server-api</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+  </PropertyGroup>
+</Project>

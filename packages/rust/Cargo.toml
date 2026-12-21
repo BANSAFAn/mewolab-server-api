@@ -1,0 +1,12 @@
+[package]
+name = "meowlab-server-api"
+version = "1.0.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "Official Rust SDK for MeowLab Open API — query 1,235+ real online Minecraft servers and verify project safety status."
+homepage = "https://meowlab.fun/api/"
+repository = "https://github.com/BANSAFAn/mewolab-server-api"
+
+[dependencies]
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+serde = { version = "1", features = ["derive"] }
