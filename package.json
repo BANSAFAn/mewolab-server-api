@@ -1,0 +1,44 @@
+{
+  "name": "meowlab-server-api",
+  "version": "1.0.0",
+  "description": "Official zero-dependency JavaScript/TypeScript SDK for MeowLab Open API — query 1,235+ real online Minecraft servers (license/offline, 15 languages) and verify launcher/mod safety status in Node.js, Electron, Workers, and browsers.",
+  "keywords": [
+    "minecraft",
+    "minecraft-servers",
+    "meowlab",
+    "xmcl",
+    "launcher",
+    "server-list",
+    "api",
+    "sdk"
+  ],
+  "homepage": "https://meowlab.fun/api/",
+  "bugs": "https://github.com/BANSAFAn/mewolab-server-api/issues",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/BANSAFAn/mewolab-server-api.git"
+  },
+  "license": "GPL-3.0-or-later",
+  "author": "Baneronetwo (MeowLab)",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node test/sdk.test.mjs"
+  }
+}
