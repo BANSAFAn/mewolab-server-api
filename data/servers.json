@@ -3,7 +3,7 @@
   "source": "MeowLab",
   "repo": "https://github.com/BANSAFAn/mewolab-server-api",
   "docs": "https://meowlab.fun/api/",
-  "updatedAt": "2026-12-20T10:44:28.739Z",
+  "updatedAt": "2026-12-21T19:59:07.721Z",
   "total": 1235,
   "counts": {
     "all": 1235,
@@ -38,7 +38,7 @@
       "icon": "https://meowlab.fun/projects/2b2t/icon.png",
       "website": "https://2b2t.org",
       "url": "https://meowlab.fun/project/2b2t/",
-      "onlineHint": 0,
+      "onlineHint": 1150,
       "tagline": "The oldest anarchy server in Minecraft history with zero rules",
       "description": "2b2t is the legendary anarchy server running continuously since December 2010 with no map resets. Spanning over 50 terabytes of terrain, players experience raw survival with total freedom and no gameplay rules.",
       "locales": {
@@ -74,7 +74,7 @@
       "icon": "https://meowlab.fun/projects/5b5t/icon.webp",
       "website": "https://5b5t.org",
       "url": "https://meowlab.fun/project/5b5t/",
-      "onlineHint": 0,
+      "onlineHint": 450,
       "tagline": "Classic vanilla anarchy server with no queue and no map resets.",
       "description": "Classic vanilla anarchy server with no queue and no map resets. Connect at 5b5t.org (Java Edition 1.7.2–1.21+). Requires an official licensed Minecraft account.",
       "locales": {
@@ -112,7 +112,7 @@
       "icon": "https://meowlab.fun/projects/6b6t/icon.webp",
       "website": "https://www.6b6t.org",
       "url": "https://meowlab.fun/project/6b6t/",
-      "onlineHint": 0,
+      "onlineHint": 850,
       "tagline": "Large no-rules anarchy server supporting both non-licensed players and crossplay.",
       "description": "Large no-rules anarchy server supporting both non-licensed players and crossplay. Connect at 6b6t.org (Java Edition 1.8–1.21+). Supports non-licensed / offline-mode Minecraft accounts.",
       "locales": {
@@ -152,7 +152,7 @@
       "icon": "https://meowlab.fun/projects/9b9t/icon.webp",
       "website": "https://9b9t.com",
       "url": "https://meowlab.fun/project/9b9t/",
-      "onlineHint": 0,
+      "onlineHint": 350,
       "tagline": "Long-running licensed vanilla anarchy server with no rules and no entry queue",
       "description": "Operating since 2016, 9b9t is a premier no-rules anarchy alternative to 2b2t with a permanent world and instant queue-free entry.",
       "locales": {
@@ -264,7 +264,7 @@
       "icon": "https://meowlab.fun/projects/anarchia-gg/icon.webp",
       "website": "https://anarchia.gg",
       "url": "https://meowlab.fun/project/anarchia-gg/",
-      "onlineHint": 0,
+      "onlineHint": 1400,
       "tagline": "One of Poland’s largest non-licensed servers featuring Anarchy, BoxPvP, and SMP.",
       "description": "One of Poland’s largest non-licensed servers featuring Anarchy, BoxPvP, and SMP. Connect at anarchia.gg (Java Edition 1.8–1.21+). Supports non-licensed / offline-mode Minecraft accounts.",
       "locales": {
@@ -493,7 +493,7 @@
       "icon": "https://meowlab.fun/projects/blocksmc/icon.webp",
       "website": "https://blocksmc.com",
       "url": "https://meowlab.fun/project/blocksmc/",
-      "onlineHint": 0,
+      "onlineHint": 6500,
       "tagline": "Popular non-licensed PvP minigame network with BedWars, SkyWars, and Duels",
       "description": "BlocksMC focuses on fast-paced PvP minigames including BedWars, SkyWars, EggWars, Gravity, and Duels with low European ping and no license requirement.",
       "locales": {
@@ -866,7 +866,7 @@
       "icon": "https://meowlab.fun/projects/complex-gaming/icon.png",
       "website": "https://mc-complex.com",
       "url": "https://meowlab.fun/project/complex-gaming/",
-      "onlineHint": 0,
+      "onlineHint": 3800,
       "tagline": "Ultimate Minecraft network featuring Pixelmon, Skyblock, and Survival",
       "description": "Complex Gaming features an extensive network spanning massive Pixelmon servers with gyms, custom Skyblock, Prison, Factions, and enhanced Survival worlds.",
       "locales": {
@@ -1130,7 +1130,7 @@
       "icon": "https://meowlab.fun/projects/crafted-pl/icon.webp",
       "website": "https://crafted.pl",
       "url": "https://meowlab.fun/project/crafted-pl/",
-      "onlineHint": 0,
+      "onlineHint": 1300,
       "tagline": "Well-known Polish non-licensed network: FreeBuild, Skyblock, Survival Extreme.",
       "description": "Well-known Polish non-licensed network: FreeBuild, Skyblock, Survival Extreme. Connect at crafted.pl (Java Edition 1.8–1.21+). Supports non-licensed / offline-mode Minecraft accounts.",
       "locales": {
@@ -1320,7 +1320,7 @@
       "icon": "https://meowlab.fun/projects/cubecraft/icon.png",
       "website": "https://www.cubecraft.net",
       "url": "https://meowlab.fun/project/cubecraft/",
-      "onlineHint": 0,
+      "onlineHint": 3200,
       "tagline": "One of the most popular minigame networks worldwide for Java & Bedrock, home of EggWars, SkyWars, and Lucky Islands.",
       "description": "CubeCraft Games is one of the world's largest Minecraft server networks and an official Minecraft Bedrock partner. Famous for inventing EggWars, CubeCraft offers high-quality SkyWars, Lucky Islands, Tower Defence, and parkour challenges with low latency.",
       "locales": {
@@ -1398,7 +1398,7 @@
       "icon": "https://meowlab.fun/projects/donutsmp/icon.png",
       "website": "https://donutsmp.net",
       "url": "https://meowlab.fun/project/donutsmp/",
-      "onlineHint": 0,
+      "onlineHint": 18000,
       "tagline": "Leading Hardcore Lifesteal SMP server with intense PvP and raiding",
       "description": "DonutSMP is the world's most popular Hardcore SMP server featuring Lifesteal mechanics where you steal max hearts on kills. Build bases, wage clan wars, and survive high-stakes PvP.",
       "locales": {
@@ -1586,7 +1586,7 @@
       "icon": "https://meowlab.fun/projects/fakepixel/icon.webp",
       "website": "https://fakepixel.fun",
       "url": "https://meowlab.fun/project/fakepixel/",
-      "onlineHint": 0,
+      "onlineHint": 2200,
       "tagline": "Popular non-licensed server featuring Skyblock, BedWars, SkyWars, and Duels.",
       "description": "Popular non-licensed server featuring Skyblock, BedWars, SkyWars, and Duels. Connect at mc.fakepixel.fun (Java Edition 1.8–1.21+). Supports non-licensed / offline-mode Minecraft accounts.",
       "locales": {
@@ -1778,7 +1778,7 @@
       "icon": "https://meowlab.fun/projects/gommehd/icon.png",
       "website": "https://www.gommehd.net",
       "url": "https://meowlab.fun/project/gommehd/",
-      "onlineHint": 0,
+      "onlineHint": 2600,
       "tagline": "The biggest German-speaking Minecraft network with competitive BedWars",
       "description": "GommeHD.net is Europe's premier competitive Minecraft server network, famous for establishing European BedWars metas, TTT, CityBuild, and exciting PvP game modes.",
       "locales": {
@@ -1815,7 +1815,7 @@
       "icon": "https://meowlab.fun/projects/griefergames/icon.webp",
       "website": "https://griefergames.net",
       "url": "https://meowlab.fun/project/griefergames/",
-      "onlineHint": 0,
+      "onlineHint": 1500,
       "tagline": "Germany’s largest CityBuild network with massive player economy and plots.",
       "description": "Germany’s largest CityBuild network with massive player economy and plots. Connect at griefergames.net (Java Edition 1.7.2–1.21+). Requires an official licensed Minecraft account.",
       "locales": {
@@ -1893,7 +1893,7 @@
       "icon": "https://meowlab.fun/projects/hoplite/icon.webp",
       "website": "https://hoplite.gg",
       "url": "https://meowlab.fun/project/hoplite/",
-      "onlineHint": 0,
+      "onlineHint": 2200,
       "tagline": "Action-packed licensed Battle Royale and Civilizations server with legendary weapons",
       "description": "Hoplite is a modern licensed PvP server featuring 100-player Battle Royale matches with custom legendary weapons, mythic crafting, and Civilizations events.",
       "locales": {
@@ -2041,7 +2041,7 @@
       "icon": "https://meowlab.fun/projects/hyping/icon.webp",
       "website": "https://hyping.fr",
       "url": "https://meowlab.fun/project/hyping/",
-      "onlineHint": 0,
+      "onlineHint": 1900,
       "tagline": "Popular French server featuring custom Skyblock, OneBlock, and Survival.",
       "description": "Popular French server featuring custom Skyblock, OneBlock, and Survival. Connect at play.hyping.fr (Java Edition 1.8–1.21+). Requires an official licensed Minecraft account.",
       "locales": {
@@ -2081,7 +2081,7 @@
       "icon": "https://meowlab.fun/projects/hypixel/icon.png",
       "website": "https://hypixel.net",
       "url": "https://meowlab.fun/project/hypixel/",
-      "onlineHint": 0,
+      "onlineHint": 35000,
       "tagline": "The world's largest Minecraft minigame & SkyBlock server network",
       "description": "Hypixel Network is the record-breaking Minecraft server network featuring iconic game modes like BedWars, SkyWars, Hypixel SkyBlock, Murder Mystery, and dozens of custom minigames with a massive global community.",
       "locales": {
@@ -2575,7 +2575,7 @@
       "icon": "https://meowlab.fun/projects/mchub/icon.webp",
       "website": "https://mchub.com",
       "url": "https://meowlab.fun/project/mchub/",
-      "onlineHint": 0,
+      "onlineHint": 1600,
       "tagline": "Popular crossplay network featuring Skyblock, Prison, and Survival.",
       "description": "Popular crossplay network featuring Skyblock, Prison, and Survival. Connect at play.mchub.com (Java Edition 1.8+). Requires an official licensed Minecraft account.",
       "locales": {
@@ -2841,7 +2841,7 @@
       "icon": "https://meowlab.fun/projects/minehut/icon.png",
       "website": "https://minehut.com",
       "url": "https://meowlab.fun/project/minehut/",
-      "onlineHint": 0,
+      "onlineHint": 5500,
       "tagline": "Massive server network and instant free Minecraft server creation platform",
       "description": "Minehut is an innovative platform connecting thousands of community-hosted Minecraft servers with a central hub, allowing players to launch and play their own servers within minutes.",
       "locales": {
@@ -3033,7 +3033,7 @@
       "icon": "https://meowlab.fun/projects/minemen-club/icon.webp",
       "website": "https://minemen.club/",
       "url": "https://meowlab.fun/project/minemen-club/",
-      "onlineHint": 0,
+      "onlineHint": 1800,
       "tagline": "High-population competitive Minecraft PvP practice and duels network",
       "description": "Minemen Club is a flagship licensed Minecraft PvP network hosting ranked duels, Boxing, NoDebuff, BedFight, and tournaments with custom anticheat and multi-region proxies.",
       "locales": {
@@ -3932,7 +3932,7 @@
       "icon": "https://meowlab.fun/projects/purple-prison/icon.webp",
       "website": "https://purpleprison.net",
       "url": "https://meowlab.fun/project/purple-prison/",
-      "onlineHint": 0,
+      "onlineHint": 950,
       "tagline": "Classic licensed OP Prison network with deep economy, custom enchants, and gang PvP",
       "description": "Running for over a decade, Purple Prison delivers a polished OP Prison experience with custom pickaxe enchants, player mines, gangs, and competitive PvP.",
       "locales": {
@@ -3971,7 +3971,7 @@
       "icon": "https://meowlab.fun/projects/pvp-legacy/icon.webp",
       "website": "https://pvplegacy.net/",
       "url": "https://meowlab.fun/project/pvp-legacy/",
-      "onlineHint": 0,
+      "onlineHint": 1100,
       "tagline": "Leading licensed Minecraft server for modern 1.9+ combat practice and custom duels",
       "description": "PvP Legacy is the premier Java Edition practice server for modern Minecraft combat (1.9–1.21+), featuring custom kit editors, Crystal PvP, Axe/Shield duels, and ranked matchmaking.",
       "locales": {
@@ -4195,7 +4195,7 @@
       "icon": "https://meowlab.fun/projects/rinaorc/icon.webp",
       "website": "https://rinaorc.com",
       "url": "https://meowlab.fun/project/rinaorc/",
-      "onlineHint": 0,
+      "onlineHint": 1800,
       "tagline": "Large French non-licensed minigames network with BedWars, Practice, and Skyblock.",
       "description": "Large French non-licensed minigames network with BedWars, Practice, and Skyblock. Connect at play.rinaorc.com (Java Edition 1.8–1.21+). Supports non-licensed / offline-mode Minecraft accounts.",
       "locales": {
@@ -4611,7 +4611,7 @@
       "icon": "https://meowlab.fun/projects/universocraft/icon.webp",
       "website": "https://www.universocraft.com",
       "url": "https://meowlab.fun/project/universocraft/",
-      "onlineHint": 0,
+      "onlineHint": 9500,
       "tagline": "Massive non-licensed minigame network with BedWars, SkyWars, EggWars, and ArenaPvP",
       "description": "UniversoCraft is one of the largest cracked-friendly Minecraft networks worldwide, featuring thousands of concurrent players across BedWars, SkyWars, Survival, and ArenaPvP.",
       "locales": {
@@ -4798,7 +4798,7 @@
       "icon": "https://meowlab.fun/projects/wynncraft/icon.png",
       "website": "https://wynncraft.com",
       "url": "https://meowlab.fun/project/wynncraft/",
-      "onlineHint": 0,
+      "onlineHint": 3600,
       "tagline": "The largest MMORPG in vanilla Minecraft without any client mods",
       "description": "Wynncraft is a complete MMORPG experience built entirely in Minecraft. Explore vast provinces, master unique classes with custom skill trees, conquer challenging dungeons, and join epic guild wars.",
       "locales": {
@@ -5350,7 +5350,7 @@
       "icon": "https://mc-server-listing.s3.amazonaws.com/6bbb214f-bea7-48e3-bf5b-9322d02cb454.png",
       "website": "",
       "url": "https://meowlab.fun/category/server/?q=fms.mccisland.net",
-      "onlineHint": 207,
+      "onlineHint": 2800,
       "tagline": "A free-to-play multiplayer server for Minecraft: Java Edition full of exciting mini-games!",
       "description": "A free-to-play multiplayer server for Minecraft: Java Edition full of exciting mini-games!"
     },
@@ -13006,7 +13006,7 @@
       "icon": "https://minecraft-mp.com/images/favicon/52462.png?ts=1701012659",
       "website": "",
       "url": "https://meowlab.fun/category/server/?q=mpu.jartex.fun",
-      "onlineHint": 1060,
+      "onlineHint": 2400,
       "tagline": "JartexNetwork is a Minecraft server! Open for all players. Our server's player base is intermittently growing since it's first released, users around...",
       "description": "JartexNetwork is a Minecraft server! Open for all players. Our server's player base is intermittently growing since it's first released, users around..."
     },
