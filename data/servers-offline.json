@@ -3,12 +3,12 @@
   "source": "MeowLab",
   "repo": "https://github.com/BANSAFAn/mewolab-server-api",
   "docs": "https://meowlab.fun/api/",
-  "updatedAt": "2026-12-20T10:44:28.739Z",
-  "total": 52,
+  "updatedAt": "2026-12-24T08:29:15.484Z",
+  "total": 53,
   "counts": {
-    "all": 1235,
-    "license": 1183,
-    "offline": 52,
+    "all": 2642,
+    "license": 2589,
+    "offline": 53,
     "featured": 128
   },
   "servers": [
@@ -36,7 +36,7 @@
       "icon": "https://meowlab.fun/projects/6b6t/icon.webp",
       "website": "https://www.6b6t.org",
       "url": "https://meowlab.fun/project/6b6t/",
-      "onlineHint": 0,
+      "onlineHint": 850,
       "tagline": "Large no-rules anarchy server supporting both non-licensed players and crossplay.",
       "description": "Large no-rules anarchy server supporting both non-licensed players and crossplay. Connect at 6b6t.org (Java Edition 1.8–1.21+). Supports non-licensed / offline-mode Minecraft accounts.",
       "locales": {
@@ -74,7 +74,7 @@
       "icon": "https://meowlab.fun/projects/anarchia-gg/icon.webp",
       "website": "https://anarchia.gg",
       "url": "https://meowlab.fun/project/anarchia-gg/",
-      "onlineHint": 0,
+      "onlineHint": 1400,
       "tagline": "One of Poland’s largest non-licensed servers featuring Anarchy, BoxPvP, and SMP.",
       "description": "One of Poland’s largest non-licensed servers featuring Anarchy, BoxPvP, and SMP. Connect at anarchia.gg (Java Edition 1.8–1.21+). Supports non-licensed / offline-mode Minecraft accounts.",
       "locales": {
@@ -152,7 +152,7 @@
       "icon": "https://meowlab.fun/projects/blocksmc/icon.webp",
       "website": "https://blocksmc.com",
       "url": "https://meowlab.fun/project/blocksmc/",
-      "onlineHint": 0,
+      "onlineHint": 6500,
       "tagline": "Popular non-licensed PvP minigame network with BedWars, SkyWars, and Duels",
       "description": "BlocksMC focuses on fast-paced PvP minigames including BedWars, SkyWars, EggWars, Gravity, and Duels with low European ping and no license requirement.",
       "locales": {
@@ -228,7 +228,7 @@
       "icon": "https://meowlab.fun/projects/crafted-pl/icon.webp",
       "website": "https://crafted.pl",
       "url": "https://meowlab.fun/project/crafted-pl/",
-      "onlineHint": 0,
+      "onlineHint": 1300,
       "tagline": "Well-known Polish non-licensed network: FreeBuild, Skyblock, Survival Extreme.",
       "description": "Well-known Polish non-licensed network: FreeBuild, Skyblock, Survival Extreme. Connect at crafted.pl (Java Edition 1.8–1.21+). Supports non-licensed / offline-mode Minecraft accounts.",
       "locales": {
@@ -416,7 +416,7 @@
       "icon": "https://meowlab.fun/projects/fakepixel/icon.webp",
       "website": "https://fakepixel.fun",
       "url": "https://meowlab.fun/project/fakepixel/",
-      "onlineHint": 0,
+      "onlineHint": 2200,
       "tagline": "Popular non-licensed server featuring Skyblock, BedWars, SkyWars, and Duels.",
       "description": "Popular non-licensed server featuring Skyblock, BedWars, SkyWars, and Duels. Connect at mc.fakepixel.fun (Java Edition 1.8–1.21+). Supports non-licensed / offline-mode Minecraft accounts.",
       "locales": {
@@ -989,7 +989,7 @@
       "icon": "https://meowlab.fun/projects/minehut/icon.png",
       "website": "https://minehut.com",
       "url": "https://meowlab.fun/project/minehut/",
-      "onlineHint": 0,
+      "onlineHint": 5500,
       "tagline": "Massive server network and instant free Minecraft server creation platform",
       "description": "Minehut is an innovative platform connecting thousands of community-hosted Minecraft servers with a central hub, allowing players to launch and play their own servers within minutes.",
       "locales": {
@@ -1371,7 +1371,7 @@
       "icon": "https://meowlab.fun/projects/rinaorc/icon.webp",
       "website": "https://rinaorc.com",
       "url": "https://meowlab.fun/project/rinaorc/",
-      "onlineHint": 0,
+      "onlineHint": 1800,
       "tagline": "Large French non-licensed minigames network with BedWars, Practice, and Skyblock.",
       "description": "Large French non-licensed minigames network with BedWars, Practice, and Skyblock. Connect at play.rinaorc.com (Java Edition 1.8–1.21+). Supports non-licensed / offline-mode Minecraft accounts.",
       "locales": {
@@ -1562,7 +1562,7 @@
       "icon": "https://meowlab.fun/projects/universocraft/icon.webp",
       "website": "https://www.universocraft.com",
       "url": "https://meowlab.fun/project/universocraft/",
-      "onlineHint": 0,
+      "onlineHint": 9500,
       "tagline": "Massive non-licensed minigame network with BedWars, SkyWars, EggWars, and ArenaPvP",
       "description": "UniversoCraft is one of the largest cracked-friendly Minecraft networks worldwide, featuring thousands of concurrent players across BedWars, SkyWars, Survival, and ArenaPvP.",
       "locales": {
@@ -1915,6 +1915,41 @@
       "onlineHint": 6,
       "tagline": "Vortex Network (CRACKED) As of currently, we have two unique gamemodes: Prisons and Skyblock. Both give a balanced and unique experience that is...",
       "description": "Vortex Network (CRACKED) As of currently, we have two unique gamemodes: Prisons and Skyblock. Both give a balanced and unique experience that is..."
+    },
+    {
+      "slug": "crackedpvp",
+      "name": "Crackedpvp",
+      "shortName": "Crackedpvp",
+      "ip": "crackedpvp.club",
+      "host": "crackedpvp.club",
+      "port": 25565,
+      "accessMode": "offline",
+      "verified": false,
+      "featured": false,
+      "country": "GLOBAL",
+      "platforms": [
+        "XCord 1.7.x - 26.x"
+      ],
+      "tags": [
+        "server",
+        "Minecraft Server"
+      ],
+      "icon": "https://api.mcsrvstat.us/icon/crackedpvp.club",
+      "website": "",
+      "url": "https://meowlab.fun/en/category/server/?q=crackedpvp.club",
+      "onlineHint": 50,
+      "tagline": "Crackedpvp — 🗡 CRACKEDPVP ┃ [NA East] 🏹 ᴘʀᴀᴄᴛɪᴄᴇ ● ꜰꜰᴀ ● ѕᴜʀᴠɪᴠᴀʟ",
+      "description": "Crackedpvp — 🗡 CRACKEDPVP ┃ [NA East] 🏹 ᴘʀᴀᴄᴛɪᴄᴇ ● ꜰꜰᴀ ● ѕᴜʀᴠɪᴠᴀʟ",
+      "locales": {
+        "uk": {
+          "tagline": "Crackedpvp — 🗡 CRACKEDPVP ┃ [NA East] 🏹 ᴘʀᴀᴄᴛɪᴄᴇ ● ꜰꜰᴀ ● ѕᴜʀᴠɪᴠᴀʟ",
+          "description": "Crackedpvp — 🗡 CRACKEDPVP ┃ [NA East] 🏹 ᴘʀᴀᴄᴛɪᴄᴇ ● ꜰꜰᴀ ● ѕᴜʀᴠɪᴠᴀʟ"
+        },
+        "en": {
+          "tagline": "Crackedpvp — 🗡 CRACKEDPVP ┃ [NA East] 🏹 ᴘʀᴀᴄᴛɪᴄᴇ ● ꜰꜰᴀ ● ѕᴜʀᴠɪᴠᴀʟ",
+          "description": "Crackedpvp — 🗡 CRACKEDPVP ┃ [NA East] 🏹 ᴘʀᴀᴄᴛɪᴄᴇ ● ꜰꜰᴀ ● ѕᴜʀᴠɪᴠᴀʟ"
+        }
+      }
     }
   ]
 }
